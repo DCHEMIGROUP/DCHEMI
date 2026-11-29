@@ -181,14 +181,13 @@ Edit content in `data.py` / `notes.py` (copy, chemistry, prices) or `pages.py` (
 
 ## 7. Cloudflare Pages deployment
 
-1. **Push to GitHub** — create an empty repo, then from this folder:
+Repository: **https://github.com/DCHEMIGROUP/DCHEMI** (branch `main`, site root = repo root).
+
+1. **Push to GitHub** — the repo already exists, so a normal change cycle is:
    ```powershell
-   git init
    git add .
-   git commit -m "Peflag static site"
-   git branch -M main
-   git remote add origin https://github.com/<user>/peflag.git
-   git push -u origin main
+   git commit -m "Describe the change"
+   git push origin main
    ```
 2. **Create the Pages project** — Cloudflare dashboard → *Workers & Pages* → *Create* → *Pages* →
    *Connect to Git* → pick the repo.
