@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Peflag — peflag.com
+   POLYMER — vivalr.com
    Metabolic & weight-management research peptides, bulk B2B supply
    Single stylesheet, no external dependencies.
    ========================================================================== */
@@ -398,11 +398,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 0 1.1rem 1.1rem; }
 .table-wrap .price-table thead th { background: #fff; }
 
-# -*- coding: utf-8 -*-
-"""Swap the old strength-picker CSS block for the buy-box / inquiry-list styles."""
-PATH = r"C:\Users\panli\Documents\deepseek-harness\default-workspace\peflag\assets\css\main.css"
-
-NEW = r"""/* ---------- 11b. Buy box (product page configurator) ---------- */
+/* ---------- 11b. Buy box (product page configurator) ---------- */
 .buy-card {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
   padding: clamp(1.15rem, 2.2vw, 1.7rem); box-shadow: var(--shadow-sm);

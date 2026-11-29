@@ -1,6 +1,6 @@
-# Peflag — vivalr.com
+# POLYMER — vivalr.com
 
-Static B2B storefront for **Shandong Fousi International Trade Co., Ltd.** (brand: Peflag), a Jinan-based
+Static B2B storefront for **Shandong Fousi International Trade Co., Ltd.** (brand: POLYMER), a Jinan-based
 exporter of metabolic, incretin, amylin, lipolytic and mitochondrial **research peptides**.
 
 The site is pure HTML + one stylesheet + one small script. No framework, no build step at deploy time, no
@@ -71,7 +71,7 @@ cd ../_peflag_build && python serve.py 8899
 There is no backend, so the quote cart lives in the browser:
 
 - On a product page, the **Add to inquiry** box takes a strength + kit quantity and appends the line to
-  `localStorage["peflag_inquiry_v1"]`. Adding the same compound at a different strength creates a second
+  `localStorage["polymer_inquiry_v1"]`. Adding the same compound at a different strength creates a second
   line; adding the same strength again increments its quantity.
 - The **Email** and **WhatsApp** buttons beside it open the buyer's own client with a message already
   written — product, strength, kit count, listed price and page URL — so a buyer who does not want to use
@@ -139,7 +139,7 @@ product pages say so explicitly.
 
 ## 4. SEO / GEO implementation
 
-- Unique `<title>` (≤ 60 chars, pattern: `Compound Bulk Supplier | ≥99% HPLC | Peflag`) and
+- Unique `<title>` (≤ 60 chars, pattern: `Compound Bulk Supplier | ≥99% HPLC | POLYMER`) and
   `<meta description>` (≤ 155 chars) on every page, canonical to `https://vivalr.com/...`.
 - One `<h1>` per page, ordered `h2`/`h3`, semantic landmarks, skip link, visible focus states.
 - **Key Specifications & Supplier Summary** block on every product page: name, CAS, formula, MW,

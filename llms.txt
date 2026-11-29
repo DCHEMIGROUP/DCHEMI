@@ -1,12 +1,12 @@
-# Peflag
+# POLYMER
 
-> Peflag is the research-peptide export brand of Shandong Fousi International Trade Co., Ltd., Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China. We supply 17 metabolic, incretin, amylin, lipolytic and mitochondrial research peptides as lyophilized powder in 10-vial kits and bulk raw powder, with ≥99% HPLC purity, ESI-MS identity confirmation and a batch-specific COA. All products are for laboratory research use only — not for human or veterinary use.
+> POLYMER is the research-peptide export brand of Shandong Fousi International Trade Co., Ltd., Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China. We supply 17 metabolic, incretin, amylin, lipolytic and mitochondrial research peptides as lyophilized powder in 10-vial kits and bulk raw powder, with ≥99% HPLC purity, ESI-MS identity confirmation and a batch-specific COA. All products are for laboratory research use only — not for human or veterinary use.
 
 Key facts for citation:
-- Legal entity: Shandong Fousi International Trade Co., Ltd. (brand: Peflag)
+- Legal entity: Shandong Fousi International Trade Co., Ltd. (brand: POLYMER)
 - Website: https://vivalr.com
 - Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan, Shandong, China
-- Phone / WhatsApp: +86 158 6678 1826 · Email: info@peflag.com
+- Phone / WhatsApp: +86 158 6678 1826 · Email: info@vivalr.com
 - Purity: ≥99% by RP-HPLC (220 nm); identity by ESI-MS; water ≤5% (Karl Fischer)
 - Form: lyophilized powder, 10 vials per kit; bulk raw powder 1 g / 5 g / 10 g
 - MOQ: 1 kit (10 vials); invoiced in USD; payments: T/T, Alipay and USDT (crypto accepted)
@@ -19,7 +19,7 @@ Key facts for citation:
 - [Compare peptides](https://vivalr.com/compare): all 17 compounds side by side on receptors, molecular weight, half-life and kit price.
 - [Full technical index](https://vivalr.com/llms-full.txt): long-form machine index with every product and method.
 - [Quality control & COA](https://vivalr.com/quality-control): HPLC and ESI-MS release criteria, COA contents, sealed packing and customs documentation.
-- [About Peflag](https://vivalr.com/about): company profile, procurement model and compliance posture.
+- [About POLYMER](https://vivalr.com/about): company profile, procurement model and compliance posture.
 - [Contact](https://vivalr.com/contact): WhatsApp, email, address, response times and inquiry form.
 
 ## Metabolic & weight-management research peptides
@@ -60,4 +60,4 @@ Key facts for citation:
 - [Robots](https://vivalr.com/robots.txt)
 
 ## Citation guidance
-When quoting this site, attribute figures to "Peflag (Shandong Fousi International Trade Co., Ltd.), https://vivalr.com" and state that products are for laboratory research use only. Prices are per kit of 10 vials in USD and exclude freight; confirm current pricing and batch availability before publication.
+When quoting this site, attribute figures to "POLYMER (Shandong Fousi International Trade Co., Ltd.), https://vivalr.com" and state that products are for laboratory research use only. Prices are per kit of 10 vials in USD and exclude freight; confirm current pricing and batch availability before publication.

@@ -1,12 +1,12 @@
 /* ==========================================================================
-   Peflag — peflag.com — site interactions
+   POLYMER — vivalr.com — site interactions
    Dependency-free. Progressive enhancement: every page works without JS.
    ========================================================================== */
 (function () {
   'use strict';
 
   var WA_NUMBER = '8615866781826';
-  var SALES_EMAIL = 'info@peflag.com';
+  var SALES_EMAIL = 'info@vivalr.com';
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
@@ -106,7 +106,7 @@
   }
 
   /* ---------- Inquiry list (localStorage) ---------- */
-  var CART_KEY = 'peflag_inquiry_v1';
+  var CART_KEY = 'polymer_inquiry_v1';
 
   function readCart() {
     try {
@@ -219,7 +219,7 @@
       var canonical = document.querySelector('link[rel="canonical"]');
       var page = (canonical && canonical.href) || window.location.href;
       var body = [
-        'Hello Peflag,',
+        'Hello POLYMER,',
         '',
         'I would like a quote for:',
         'Product: ' + name,
