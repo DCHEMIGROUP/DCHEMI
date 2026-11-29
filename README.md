@@ -1,6 +1,6 @@
 # POLYMER — vivalr.com
 
-Static B2B storefront for **Shandong Fousi International Trade Co., Ltd.** (brand: POLYMER), a Jinan-based
+Static B2B storefront for **Shandong Polymer International Trade Co., Ltd.** (brand: POLYMER), a Jinan-based
 exporter of metabolic, incretin, amylin, lipolytic and mitochondrial **research peptides**.
 
 The site is pure HTML + one stylesheet + one small script. No framework, no build step at deploy time, no
