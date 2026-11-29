@@ -369,6 +369,15 @@
       ? card.nextElementSibling
       : document.querySelector('[data-quote-success]');
     var errorBox = $('[data-form-error]', form);
+    var stepEls = document.querySelectorAll('.flow-steps li');
+    function setStep(n) {
+      for (var i = 0; i < stepEls.length; i++) {
+        if (i === n - 1) stepEls[i].classList.add('is-current');
+        else stepEls[i].classList.remove('is-current');
+      }
+    }
+    var jump = document.querySelector('a[href="#send"]');
+    if (jump) jump.addEventListener('click', function () { setStep(2); });
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -409,6 +418,7 @@
         if (wab) wab.href = waLink;
         if (pre) pre.textContent = message;
         success.hidden = false;
+        setStep(3);
         success.scrollIntoView({ behavior: 'smooth', block: 'center' });
         var heading = $('h3', success);
         if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({ preventScroll: true }); }

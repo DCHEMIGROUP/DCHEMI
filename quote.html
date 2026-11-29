@@ -98,6 +98,11 @@
       </div>
 
       <div data-quote-body hidden>
+        <ol class="flow-steps" aria-label="Inquiry steps">
+          <li class="is-current"><span>1</span> Review your list</li>
+          <li><span>2</span> Add your details</li>
+          <li><span>3</span> Send by email or WhatsApp</li>
+        </ol>
         <div class="table-wrap" style="padding:0">
           <table class="quote-table">
             <caption class="sr-only">Products in your inquiry list</caption>
@@ -116,6 +121,7 @@
             <b data-quote-total>$0</b>
           </div>
           <div class="btn-row">
+            <a class="btn btn-primary btn-sm" href="#send">Continue to send &rarr;</a>
             <a class="btn btn-ghost btn-sm" href="products/">Add more compounds</a>
             <button class="btn btn-ghost btn-sm" type="button" data-quote-clear>Clear list</button>
           </div>
@@ -134,9 +140,10 @@
             </div>
           </div>
           <div>
-            <div class="form-card">
-              <h2 style="font-size:1.22rem">Send this inquiry</h2>
-              <p class="sub">Nothing is transmitted until you press send in your email client or WhatsApp.</p>
+            <div class="form-card" id="send">
+              <p class="flow-kicker">Step 2 of 3</p>
+              <h2 style="font-size:1.22rem">Where should the quote go?</h2>
+              <p class="sub">Nothing is sent until you press send in your email client or WhatsApp.</p>
               <form data-quote-form novalidate>
                 <div class="field-row">
                   <div class="field">
@@ -167,12 +174,13 @@
                   <textarea id="q-msg" name="message" rows="3" placeholder="COA requirements, target delivery date, labelling, tender reference&hellip;"></textarea>
                 </div>
                 <div class="form-error" data-form-error hidden role="alert"></div>
-                <button class="btn btn-primary btn-block" type="submit">Prepare inquiry &rarr;</button>
+                <button class="btn btn-primary btn-block" type="submit">Prepare my inquiry &rarr;</button>
                 <p class="form-note">The message lists every line with quantities and prices. Prefer to write directly?
                 <a href="mailto:info@vivalr.com">info@vivalr.com</a> or <a href="https://wa.me/8618354173810?text=Hello%20POLYMER%2C%20I%20would%20like%20a%20bulk%20quote%20for%20metabolic%20research%20peptides." rel="noopener">WhatsApp</a>.</p>
               </form>
             </div>
             <div class="form-success" data-quote-success hidden>
+              <p class="flow-kicker">Step 3 of 3</p>
               <h3>Your inquiry is ready to send</h3>
               <p>Email opens a pre-filled draft; WhatsApp opens the chat with the full list. Both carry every line,
               quantity and the estimated total.</p>
@@ -258,6 +266,6 @@
     <span class="cart-count" data-cart-count data-empty="true">0</span></a>
   <a class="btn btn-wa" href="https://wa.me/8618354173810?text=Hello%20POLYMER%2C%20I%20would%20like%20a%20bulk%20quote%20for%20metabolic%20research%20peptides." rel="noopener">WhatsApp</a>
 </div>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=20261130" defer></script>
 </body>
 </html>
