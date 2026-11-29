@@ -1,4 +1,4 @@
-# robots.txt — https://peflag.com
+# robots.txt — https://vivalr.com
 User-agent: *
 Allow: /
 Disallow: /404.html
@@ -81,5 +81,5 @@ User-agent: DuckAssistBot
 Allow: /
 
 # ---- Machine-readable index ----------------------------------------------
-# llms.txt: https://peflag.com/llms.txt
-Sitemap: https://peflag.com/sitemap.xml
+# llms.txt: https://vivalr.com/llms.txt
+Sitemap: https://vivalr.com/sitemap.xml
