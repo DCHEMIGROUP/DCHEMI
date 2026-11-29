@@ -217,7 +217,7 @@ Repository: **https://github.com/DCHEMIGROUP/DCHEMI** (branch `main`, site root 
    `https://vivalr.com/$1`, status 301, instead.
 7. **Verify** — open `https://vivalr.com/`, `/products/`, one product page, `/quality-control.html`,
    `/robots.txt`, `/sitemap.xml`, `/llms.txt`. Confirm the browser shows no mixed content and the
-   WhatsApp button opens `https://wa.me/8615866781826`.
+   WhatsApp button opens `https://wa.me/8618354173810`.
 
 ## 8. Google Search Console
 

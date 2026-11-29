@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var WA_NUMBER = '8615866781826';
+  var WA_NUMBER = '8618354173810';
   var SALES_EMAIL = 'info@vivalr.com';
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
