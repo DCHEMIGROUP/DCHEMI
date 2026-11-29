@@ -203,8 +203,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .nav-cta .nav-inquiry:hover { border-color: var(--navy); color: var(--navy); background: #fff; }
 .nav-cta .nav-inquiry .cart-count { margin-left: .1rem; }
 .nav-cta .nav-wa { color: #fff; }
-@media (max-width: 1100px) { .nav-cta .nav-inquiry { display: none; } }
-@media (max-width: 940px) { .nav-cta .nav-wa { display: none; } }
+@media (max-width: 940px) {
+  .nav-cta .nav-inquiry, .nav-cta .nav-wa { display: none; }
+}
 .nav-toggle {
   display: none; margin-left: auto; width: 42px; height: 42px; align-items: center;
   justify-content: center; background: #fff; border: 1px solid var(--line-strong);
