@@ -280,12 +280,68 @@
     var tbody = $('[data-quote-rows]', root);
     var totalEl = $('[data-quote-total]', root);
     var clearBtn = $('[data-quote-clear]', root);
+    var copyBtn = $('[data-quote-copy]', root);
+    if (copyBtn) copyBtn.addEventListener('click', copyList);
+    if (quoteForm) {
+      quoteForm.addEventListener('input', function () { syncQuickLinks(readCart()); });
+    }
+
+    var quoteForm = $('form[data-quote-form]');
+
+    function quickMessage(items) {
+      if (quoteForm) return buildQuoteMessage(quoteForm, items);
+      return buildListText(items);
+    }
+
+    function syncQuickLinks(items) {
+      if (!items || !items.length) return;
+      var subject = 'Bulk quote request — ' + items.length + (items.length === 1 ? ' product' : ' products');
+      var body = quickMessage(items);
+      var mail = $('[data-quick-mail]');
+      var wa = $('[data-quick-wa]');
+      if (mail) mail.href = 'mailto:' + SALES_EMAIL + '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+      if (wa) wa.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(body);
+    }
+
+    function flash(btn, text) {
+      if (!btn) return;
+      var original = btn.getAttribute('data-label') || btn.textContent;
+      btn.setAttribute('data-label', original);
+      btn.textContent = text;
+      setTimeout(function () { btn.textContent = original; }, 1800);
+    }
+
+    function copyList() {
+      var items = readCart();
+      if (!items.length) return;
+      var text = buildListText(items);
+      var done = function () { flash($('[data-quote-copy]'), 'Copied'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
+    function fallbackCopy(text, done) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { /* ignore */ }
+      document.body.removeChild(ta);
+    }
 
     function render() {
       var items = readCart();
       var s = syncCartUI(items);
       if (empty) empty.hidden = items.length > 0;
       if (body) body.hidden = items.length === 0;
+      syncQuickLinks(items);
       if (totalEl) totalEl.textContent = money(s.total);
       if (!tbody) return;
       tbody.innerHTML = items.map(function (it, i) {
@@ -333,6 +389,19 @@
     }
     window.addEventListener('storage', function (e) { if (e.key === CART_KEY) render(); });
     render();
+  }
+
+  function buildListText(items) {
+    var s = cartStats(items);
+    var lines = ['Inquiry — ' + s.lines + (s.lines === 1 ? ' product' : ' products') + ', ' +
+      s.qty + (s.qty === 1 ? ' kit' : ' kits'), ''];
+    items.forEach(function (it, i) {
+      lines.push((i + 1) + '. ' + it.name + ' — ' + it.label + ' × ' + it.qty +
+        (it.qty === 1 ? ' kit' : ' kits') + ' — ' + money(it.price) + '/kit — ' + money(it.price * it.qty));
+    });
+    lines.push('');
+    lines.push('Estimated goods total: ' + money(s.total) + ' (freight excluded)');
+    return lines.join('\n');
   }
 
   function buildQuoteMessage(form, items) {
@@ -393,13 +462,13 @@
         }
         return;
       }
-      if (!name || (!email && !wa)) {
+      if (!email || !wa) {
         if (errorBox) {
           errorBox.hidden = false;
-          errorBox.textContent = 'Please add your name and either an email address or a WhatsApp number.';
+          errorBox.textContent = 'Please add both an email address and a WhatsApp number so we can reach you.';
         }
-        var first = !name ? form.elements.name : (form.elements.email || form.elements.whatsapp);
-        if (first) first.focus();
+        var missing = !email ? form.elements.email : form.elements.whatsapp;
+        if (missing) missing.focus();
         return;
       }
       if (errorBox) errorBox.hidden = true;
