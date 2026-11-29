@@ -1,4 +1,4 @@
-# Peflag — peflag.com
+# Peflag — vivalr.com
 
 Static B2B storefront for **Shandong Fousi International Trade Co., Ltd.** (brand: Peflag), a Jinan-based
 exporter of metabolic, incretin, amylin, lipolytic and mitochondrial **research peptides**.
@@ -6,11 +6,21 @@ exporter of metabolic, incretin, amylin, lipolytic and mitochondrial **research 
 The site is pure HTML + one stylesheet + one small script. No framework, no build step at deploy time, no
 external fonts, no analytics, no CDN dependency. It is designed for GitHub → Cloudflare Pages.
 
-- Canonical host: `https://peflag.com` (never the Cloudflare preview host)
+- Canonical host: `https://vivalr.com` (never the Cloudflare preview host)
 - Language: English (B2B, laboratory buyers)
 - Compliance line on every page: *For Laboratory Research Use Only. Not for Human or Veterinary Use.*
 
 ---
+
+## 0. Current deployment (Cloudflare Worker, 2026-11)
+
+- Worker: **dchemi** on account Dchemi@yeah.net's Account (84ae04f62752cc8147f13d229fd6ff9b)
+- Routes: ivalr.com/* and www.vivalr.com/* (www 301s to the apex inside worker.js)
+- Site root: this repository root, deployed as static assets plus the worker.js entry
+- Deploy: wrangler deploy --config wrangler.jsonc
+- Legacy redirects: worker.js maps the old WooCommerce URL space (39k URLs) to the new pages;
+  _redirects still handles the .html to extensionless 301s inside the asset layer
+
 
 ## 1. What is in the box
 
@@ -130,7 +140,7 @@ product pages say so explicitly.
 ## 4. SEO / GEO implementation
 
 - Unique `<title>` (≤ 60 chars, pattern: `Compound Bulk Supplier | ≥99% HPLC | Peflag`) and
-  `<meta description>` (≤ 155 chars) on every page, canonical to `https://peflag.com/...`.
+  `<meta description>` (≤ 155 chars) on every page, canonical to `https://vivalr.com/...`.
 - One `<h1>` per page, ordered `h2`/`h3`, semantic landmarks, skip link, visible focus states.
 - **Key Specifications & Supplier Summary** block on every product page: name, CAS, formula, MW,
   sequence, purity, form, appearance, target, half-life, storage, strengths, packaging, MOQ,
@@ -195,26 +205,26 @@ Repository: **https://github.com/DCHEMIGROUP/DCHEMI** (branch `main`, site root 
    - Build command: *(empty)*
    - Build output directory: **`/`**
 3. **Deploy**, then verify the temporary Cloudflare preview URL renders correctly. Canonicals already point at
-   `peflag.com`, so nothing in the markup needs editing.
-4. **Attach the domain** — project → *Custom domains* → *Set up a domain* → `peflag.com`, then repeat for
-   `www.peflag.com`. If the domain is registered elsewhere, either move its nameservers to Cloudflare or
+   `vivalr.com`, so nothing in the markup needs editing.
+4. **Attach the domain** — project → *Custom domains* → *Set up a domain* → `vivalr.com`, then repeat for
+   `www.vivalr.com`. If the domain is registered elsewhere, either move its nameservers to Cloudflare or
    create the CNAME records Cloudflare shows.
 5. **TLS** — SSL/TLS → Overview → **Full (strict)**; Edge Certificates → **Always Use HTTPS** on;
    optionally enable HSTS (the `_headers` file already sends an HSTS header).
 6. **Redirects** — `_redirects` maps short aliases such as `/retatrutide` to the product page for print and
    trade-show links. Cloudflare accepts **relative URLs only** in that file, so the `www` → apex redirect is
-   not set there: add a **Redirect Rule** (Rules → Redirect Rules) for `www.peflag.com/*` →
-   `https://peflag.com/$1`, status 301, instead.
-7. **Verify** — open `https://peflag.com/`, `/products/`, one product page, `/quality-control.html`,
+   not set there: add a **Redirect Rule** (Rules → Redirect Rules) for `www.vivalr.com/*` →
+   `https://vivalr.com/$1`, status 301, instead.
+7. **Verify** — open `https://vivalr.com/`, `/products/`, one product page, `/quality-control.html`,
    `/robots.txt`, `/sitemap.xml`, `/llms.txt`. Confirm the browser shows no mixed content and the
    WhatsApp button opens `https://wa.me/8615866781826`.
 
 ## 8. Google Search Console
 
 1. Go to [search.google.com/search-console](https://search.google.com/search-console) → *Add property* →
-   **Domain** → `peflag.com` (DNS verification). Cloudflare DNS: add the TXT record Google gives you,
+   **Domain** → `vivalr.com` (DNS verification). Cloudflare DNS: add the TXT record Google gives you,
    proxy status *DNS only*.
-2. After verification, *Sitemaps* → submit `https://peflag.com/sitemap.xml`.
+2. After verification, *Sitemaps* → submit `https://vivalr.com/sitemap.xml`.
 3. *URL Inspection* → request indexing for `/`, `/products/`, `/quality-control.html` and the four
    highest-value compounds (semaglutide, tirzepatide, retatrutide, cagrisema).
 4. *Settings → Crawl stats* after a week: confirm `GPTBot`, `ClaudeBot`, `PerplexityBot` and
@@ -238,21 +248,21 @@ Repository: **https://github.com/DCHEMIGROUP/DCHEMI** (branch `main`, site root 
 ## 10. Host canonicalisation (must be done in Cloudflare, not in this repo)
 
 `_redirects` only accepts relative paths, so the www/http rules belong in
-**Cloudflare dashboard -> Rules -> Redirect Rules** (zone level), targeting `peflag.com`:
+**Cloudflare dashboard -> Rules -> Redirect Rules** (zone level), targeting `vivalr.com`:
 
 | # | When | Then |
 |---|------|------|
-| 1 | `http.host eq "peflag.com"` | `301 https://peflag.com/${http.request.uri.path}` |
-| 2 | `http.host eq "www.peflag.com"` | `301 https://peflag.com${http.request.uri.path}` |
+| 1 | `http.host eq "vivalr.com"` | `301 https://vivalr.com/${http.request.uri.path}` |
+| 2 | `http.host eq "www.vivalr.com"` | `301 https://vivalr.com${http.request.uri.path}` |
 
 Verify after saving:
 
 ```powershell
-curl.exe -sS -o NUL -w "%{http_code} -> %{redirect_url}`n" http://peflag.com/
-curl.exe -sS -o NUL -w "%{http_code} -> %{redirect_url}`n" https://www.peflag.com/
+curl.exe -sS -o NUL -w "%{http_code} -> %{redirect_url}`n" http://vivalr.com/
+curl.exe -sS -o NUL -w "%{http_code} -> %{redirect_url}`n" https://www.vivalr.com/
 ```
 
-Both must return a single `301` landing on `https://peflag.com/...`. No rule may point at
+Both must return a single `301` landing on `https://vivalr.com/...`. No rule may point at
 `*.workers.dev` or `*.pages.dev`.
 
 ## 11. Pages that must stay out of the index
