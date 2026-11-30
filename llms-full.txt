@@ -1,22 +1,22 @@
-# POLYMER — full technical index
+# POLYMER - full technical index
 
-> Bulk metabolic, incretin, amylin, lipolytic and mitochondrial research peptides supplied by Shandong Polymer International Trade Co., Ltd. (brand POLYMER), Jinan, Shandong, China. All products are for laboratory research use only — not for human or veterinary use.
+> Research peptides supplied by Shandong Polymer International Trade Co., Ltd. (brand POLYMER), Jinan, China. 17 compounds, lyophilized powder, >=99% HPLC with ESI-MS identity, batch COA. Research use only.
 
 ## Company
-- Legal entity: Shandong Polymer International Trade Co., Ltd.
+- Legal name: Shandong Polymer International Trade Co., Ltd.
 - Brand and website: POLYMER, https://vivalr.com
 - Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
 - Phone / WhatsApp: +86 183 5417 3810 | Email: info@vivalr.com
-- Catalogue: 17 metabolic compounds, one page per molecule, every vial strength on that page
-- Documentation: COA, HPLC chromatogram, ESI-MS spectrum, MSDS, commercial invoice, packing list
+- Catalogue size: 17 metabolic compounds, one page per molecule with every strength
+- Minimum order: 1 kit (10 vials); tiered pricing from 5 kits
 - Payments: T/T, Alipay, USDT; invoices issued in USD
 
 ## Analytical release method
-- Purity: reversed-phase HPLC, C18 4.6 × 250 mm, 220 nm, 5–65% acetonitrile gradient over 30 min; acceptance ≥99.0% main peak, no single impurity above 0.5%
+- Purity: reversed-phase HPLC, C18 4.6 x 250 mm, 220 nm, 5-65% acetonitrile gradient over 30 min; acceptance >=99.0% main peak, no single impurity above 0.5%
 - Identity: ESI-MS deconvoluted mass within 0.1% of the theoretical mass
-- Water content: Karl Fischer, ≤5.0%
+- Water content: Karl Fischer, <=5.0%
 - Fill weight: verified per vial across each kit
-- Third-party verification at an ISO/IEC 17025-accredited laboratory available on request
+- Third-party verification at an ISO/IEC 17025-accredited laboratory on request
 
 ## Catalogue
 ### Semaglutide
@@ -158,10 +158,10 @@
 ## Buyer FAQ
 - **What is the minimum order?** One kit of 10 vials; tiered pricing starts at five kits.
 - **How is purity verified?** RP-HPLC at 220 nm with area normalisation, plus ESI-MS identity per batch.
-- **Is a COA available before payment?** Yes — the batch COA, chromatogram and spectrum are sent for review first.
-- **How long does delivery take?** Stocked kits dispatch within 24–48 hours; express transit is 5–9 working days.
+- **Is a COA available before payment?** Yes - the batch COA, chromatogram and spectrum are sent first.
+- **How long does delivery take?** Stocked kits dispatch in 24-48 hours; express transit 5-9 working days.
 - **Which payment methods are accepted?** T/T, Alipay and USDT, invoiced in USD.
-- **Are products for human use?** No. They are for laboratory research only, not for human or veterinary use.
+- **Are products for human use?** No. Laboratory research only; not for human or veterinary use.
 
 ## Citation
-Attribute figures to "POLYMER (Shandong Polymer International Trade Co., Ltd.), https://vivalr.com". Prices are per kit of 10 vials in USD and exclude freight; confirm current pricing before publication.
+Attribute figures to "POLYMER (Shandong Polymer International Trade Co., Ltd.), https://vivalr.com". Prices are per kit of 10 vials in USD and exclude freight.

@@ -59,3 +59,37 @@
 /humanin/ /products/humanin 301
 /tesamorelin /products/tesamorelin 301
 /tesamorelin/ /products/tesamorelin 301
+
+# --- trailing slash normalisation: directories keep the slash, pages do not ---
+/products /products/ 301
+/guides /guides/ 301
+/about/ /about 301
+/contact/ /contact 301
+/quality-control/ /quality-control 301
+/quote/ /quote 301
+/privacy/ /privacy 301
+/compare/ /compare 301
+/chemical-sourcing/ /chemical-sourcing 301
+/products/semaglutide/ /products/semaglutide 301
+/products/tirzepatide/ /products/tirzepatide 301
+/products/retatrutide/ /products/retatrutide 301
+/products/cagrisema/ /products/cagrisema 301
+/products/cagrilintide/ /products/cagrilintide 301
+/products/survodutide/ /products/survodutide 301
+/products/mazdutide/ /products/mazdutide 301
+/products/dulaglutide/ /products/dulaglutide 301
+/products/liraglutide/ /products/liraglutide 301
+/products/aod9604/ /products/aod9604 301
+/products/adipotide/ /products/adipotide 301
+/products/5-amino-1mq/ /products/5-amino-1mq 301
+/products/mots-c/ /products/mots-c 301
+/products/ss-31/ /products/ss-31 301
+/products/aicar/ /products/aicar 301
+/products/humanin/ /products/humanin 301
+/products/tesamorelin/ /products/tesamorelin 301
+/guides/how-to-read-a-peptide-coa/ /guides/how-to-read-a-peptide-coa 301
+/guides/peptide-storage-and-reconstitution/ /guides/peptide-storage-and-reconstitution 301
+/guides/glp1-vs-gip-vs-glucagon/ /guides/glp1-vs-gip-vs-glucagon 301
+/vs/tirzepatide-vs-retatrutide/ /vs/tirzepatide-vs-retatrutide 301
+/vs/semaglutide-vs-tirzepatide/ /vs/semaglutide-vs-tirzepatide 301
+/vs/cagrilintide-vs-cagrisema/ /vs/cagrilintide-vs-cagrisema 301

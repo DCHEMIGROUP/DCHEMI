@@ -78,6 +78,13 @@ export default {
     if (target) {
       return Response.redirect(APEX + target + url.search, 301);
     }
-    return env.ASSETS.fetch(request);
+    const res = await env.ASSETS.fetch(request);
+    const ctype = res.headers.get("content-type") || "";
+    if (ctype.indexOf("text/html") !== -1) {
+      const headers = new Headers(res.headers);
+      headers.set("cache-control", "public, max-age=0, s-maxage=600, stale-while-revalidate=86400");
+      return new Response(res.body, { status: res.status, headers: headers });
+    }
+    return res;
   },
 };
