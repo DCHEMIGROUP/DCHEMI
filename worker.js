@@ -80,9 +80,14 @@ export default {
     }
     const res = await env.ASSETS.fetch(request);
     const ctype = res.headers.get("content-type") || "";
-    if (ctype.indexOf("text/html") !== -1) {
+    const isPreview = url.hostname.indexOf(".workers.dev") !== -1;
+    const touches = ctype.indexOf("text/html") !== -1 || isPreview;
+    if (touches) {
       const headers = new Headers(res.headers);
-      headers.set("cache-control", "public, max-age=0, s-maxage=600, stale-while-revalidate=86400");
+      if (ctype.indexOf("text/html") !== -1) {
+        headers.set("cache-control", "public, max-age=0, s-maxage=600, stale-while-revalidate=86400");
+      }
+      if (isPreview) headers.set("x-robots-tag", "noindex, nofollow");
       return new Response(res.body, { status: res.status, headers: headers });
     }
     return res;
