@@ -981,3 +981,33 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   .cta-full { display: none; }
   .cta-short { display: inline; }
 }
+
+
+/* RFQ list button: cart + label + count (desktop), cart only (mobile) */
+.nav-cta .nav-inquiry { display: inline-flex; align-items: center; gap: .5rem; }
+.nav-cta .nav-inquiry .rfq-cart { position: relative; display: inline-flex; align-items: center; }
+.nav-cta .nav-inquiry .rfq-cart > svg { width: 1.05rem; height: 1.05rem; }
+.nav-cta .nav-inquiry .cart-count,
+.mobile-rfq .cart-count {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 1.4rem; height: 1.4rem; padding: 0 .3rem;
+  border-radius: 999px; background: #F97316; color: #fff;
+  font-size: .72rem; font-weight: 700; line-height: 1;
+}
+.nav-cta .nav-inquiry .cart-count { margin-left: .1rem; }
+.nav-cta .nav-inquiry .cart-count[data-empty="true"] { display: inline-flex; }
+.mobile-bar .mobile-rfq { display: inline-flex; align-items: center; justify-content: center; }
+.mobile-rfq .rfq-cart > svg { width: 1.35rem; height: 1.35rem; }
+.mobile-rfq .cart-count {
+  position: absolute; top: -.55rem; right: -.7rem;
+  min-width: 1.15rem; height: 1.15rem; padding: 0 .22rem; font-size: .66rem;
+}
+
+/* header RFQ hidden on mobile: the fixed bar carries the cart */
+@media (max-width: 940px) {
+  .nav-cta .nav-inquiry { display: none; }
+}
+
+.mobile-rfq .cart-count[data-empty="true"] { display: inline-flex; }
+
+.mobile-rfq .rfq-cart { position: relative; display: inline-flex; align-items: center; }
