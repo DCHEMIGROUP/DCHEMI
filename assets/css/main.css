@@ -973,3 +973,11 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   body { font-size: 11pt; }
   a { color: #000; }
 }
+
+
+/* mobile-only short label for the dark-band CTA (desktop keeps "Request Quote") */
+.cta-short { display: none; }
+@media (max-width: 940px) {
+  .cta-full { display: none; }
+  .cta-short { display: inline; }
+}
