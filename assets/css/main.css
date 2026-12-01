@@ -1011,3 +1011,19 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .mobile-rfq .cart-count[data-empty="true"] { display: inline-flex; }
 
 .mobile-rfq .rfq-cart { position: relative; display: inline-flex; align-items: center; }
+
+/* mobile: kit stepper and line total share one row */
+@media (max-width: 760px) {
+  .hero-buy { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; row-gap: .7rem; align-items: center; }
+  .hero-buy-row, .hero-buy-bottom { display: contents; }
+  .hero-buy-row > .field:first-child { grid-column: 1 / -1; }
+  .hero-buy .hero-buy-qty { grid-column: 1; }
+  .hero-buy .hero-buy-qty > label { display: none; }
+  .hero-buy .stepper { width: 128px; max-width: 128px; height: 40px; }
+  .hero-buy .stepper button { width: 32px; }
+  .hero-buy .stepper input { min-width: 40px; }
+  .hero-buy .buy-total { grid-column: 2; display: flex; flex-direction: row; align-items: baseline;
+                          justify-content: flex-end; gap: .45rem; padding: 0; }
+  .hero-buy .buy-total b { font-size: 1.5rem; }
+  .hero-buy-actions { grid-column: 1 / -1; }
+}
