@@ -58,7 +58,7 @@ function legacyTarget(pathname, search) {
 }
 
 
-const CONTACT_TO = "info@vivalr.com";
+const CONTACT_TO = "dchemi@yeah.net";
 const CONTACT_FROM = "POLYMER Website <website@vivalr.com>";
 
 function jsonRes(obj, status = 200) {
