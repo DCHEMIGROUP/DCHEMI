@@ -1027,3 +1027,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   .hero-buy .buy-total b { font-size: 1.5rem; }
   .hero-buy-actions { grid-column: 1 / -1; }
 }
+
+/* quote page: hide the step header on phones only */
+@media (max-width: 940px) {
+  .quote-form-head { display: none; }
+}

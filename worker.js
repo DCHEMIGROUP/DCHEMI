@@ -176,17 +176,23 @@ export default {
     const res = await env.ASSETS.fetch(request);
     const ctype = res.headers.get("content-type") || "";
     const isPreview = url.hostname.indexOf(".workers.dev") !== -1;
-    const touches = ctype.indexOf("text/html") !== -1 || isPreview;
-    if (touches) {
-      const headers = new Headers(res.headers);
-      if (ctype.indexOf("text/html") !== -1) {
-        headers.set("cache-control", res.status === 200
-          ? "public, max-age=0, s-maxage=600, stale-while-revalidate=86400"
-          : "no-store");
-      }
-      if (isPreview) headers.set("x-robots-tag", "noindex, nofollow");
-      return new Response(res.body, { status: res.status, headers: headers });
+    const isHtml = ctype.indexOf("text/html") !== -1;
+    const isAsset = url.pathname.indexOf("/assets/") === 0;
+
+    if (!isHtml && !isAsset && !isPreview) return res;
+
+    const headers = new Headers(res.headers);
+    if (res.status !== 200) {
+      headers.set("cache-control", "no-store");
+    } else if (isHtml) {
+      headers.set("cache-control", "public, max-age=0, s-maxage=600, stale-while-revalidate=86400");
+    } else if (isAsset) {
+      const long = /\.(png|jpe?g|webp|avif|svg|ico)$/i.test(url.pathname);
+      headers.set("cache-control", long
+        ? "public, max-age=2592000"
+        : "public, max-age=604800");
     }
-    return res;
+    if (isPreview) headers.set("x-robots-tag", "noindex, nofollow");
+    return new Response(res.body, { status: res.status, headers: headers });
   },
 };
