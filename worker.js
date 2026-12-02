@@ -107,7 +107,7 @@ async function handleContact(request, env) {
   const country = clean(data.country, 120);
   const notes = clean(data.notes || data.message, 4000);
 
-  if (!name || (!email && !whatsapp) || !qty) return jsonRes({ ok: false, error: "required" }, 400);
+  if (!name || !email || !qty) return jsonRes({ ok: false, error: "required" }, 400);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return jsonRes({ ok: false, error: "email" }, 400);
 
   const ip = request.headers.get("cf-connecting-ip") || "unknown";

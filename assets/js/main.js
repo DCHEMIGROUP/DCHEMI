@@ -540,12 +540,12 @@
         var wa = form.elements.whatsapp ? form.elements.whatsapp.value.trim() : '';
         var qty = form.elements.quantity ? form.elements.quantity.value.trim() : '';
 
-        if (!name || (!email && !wa) || !qty) {
+        if (!name || !email || !qty) {
           if (errorBox) {
             errorBox.hidden = false;
-            errorBox.textContent = 'Please add your name, a quantity, and either an email address or a WhatsApp number so we can reply.';
+            errorBox.textContent = 'Please add your name, your email address and a quantity so we can reply.';
           }
-          var firstEmpty = !name ? form.elements.name : (!qty ? form.elements.quantity : (!email && !wa ? (form.elements.email || form.elements.whatsapp) : null));
+          var firstEmpty = !name ? form.elements.name : (!email ? form.elements.email : (!qty ? form.elements.quantity : null));
           if (firstEmpty) firstEmpty.focus();
           return;
         }

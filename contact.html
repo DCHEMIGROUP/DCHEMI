@@ -162,8 +162,8 @@
       </div>
     <div class="field-row">
       <div class="field">
-        <label for="inq-qty">Quantity</label>
-        <input id="inq-qty" name="quantity" type="text" inputmode="numeric" placeholder="e.g. 5 kits" autocomplete="off">
+        <label for="inq-qty">Quantity <span class="req">*</span></label>
+        <input id="inq-qty" name="quantity" type="text" inputmode="numeric" placeholder="e.g. 5 kits" autocomplete="off" required aria-required="true">
       </div>
       <div class="field">
         <label for="inq-country">Destination country</label>
@@ -182,8 +182,8 @@
     </div>
     <div class="field-row">
       <div class="field">
-        <label for="inq-email">Email</label>
-        <input id="inq-email" name="email" type="email" placeholder="you@lab.org" autocomplete="email">
+        <label for="inq-email">Email <span class="req">*</span></label>
+        <input id="inq-email" name="email" type="email" placeholder="you@lab.org" autocomplete="email" required aria-required="true">
       </div>
       <div class="field">
         <label for="inq-wa">WhatsApp <span class="hint">(optional)</span></label>
@@ -196,9 +196,6 @@
     </div>
     <div class="form-error" data-form-error hidden role="alert"></div>
     <button class="btn btn-primary btn-block" type="submit">Prepare inquiry &rarr;</button>
-    <p class="form-note">No account, no payment details. Submitting sends the inquiry straight to our sales desk;
-    if the connection blocks it, the Email and WhatsApp buttons still work. Prefer to write directly?
-    <a href="mailto:info@vivalr.com">info@vivalr.com</a> or <a href="https://wa.me/8618354173810?text=Hello%20POLYMER%2C%20I%20would%20like%20a%20bulk%20quote%20for%20metabolic%20research%20peptides." rel="noopener">WhatsApp</a>.</p>
   </form>
 </div>
 <div class="form-success" data-success hidden>
