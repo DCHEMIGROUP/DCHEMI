@@ -580,9 +580,9 @@
           if (pre) pre.textContent = message;
           var heading = $('h3', success);
           var note = $('p', success);
-          if (heading) heading.textContent = sent ? 'Inquiry sent' : 'Your inquiry is ready to send';
+          if (heading) heading.textContent = sent ? 'Thank you - your inquiry has been received' : 'Your inquiry is ready to send';
           if (note) note.textContent = sent
-            ? 'We have it on our side and will reply within one business day. The buttons below still work if you want a copy in your own mailbox.'
+            ? 'We have your details and will contact you within one business day (Mon-Sat, 09:00-18:00 GMT+8). The buttons below still work if you want a copy in your own mailbox.'
             : 'The form could not reach our server just now. Choose a channel below: email opens a pre-filled draft, WhatsApp opens the chat with the full text.';
           success.hidden = false;
           success.scrollIntoView({ behavior: 'smooth', block: 'center' });

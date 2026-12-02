@@ -180,7 +180,9 @@ export default {
     if (touches) {
       const headers = new Headers(res.headers);
       if (ctype.indexOf("text/html") !== -1) {
-        headers.set("cache-control", "public, max-age=0, s-maxage=600, stale-while-revalidate=86400");
+        headers.set("cache-control", res.status === 200
+          ? "public, max-age=0, s-maxage=600, stale-while-revalidate=86400"
+          : "no-store");
       }
       if (isPreview) headers.set("x-robots-tag", "noindex, nofollow");
       return new Response(res.body, { status: res.status, headers: headers });
