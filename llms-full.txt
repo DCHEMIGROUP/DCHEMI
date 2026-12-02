@@ -145,7 +145,7 @@
 - Strengths (mg per vial, 10 vials per kit): 10 mg
 - Price from: USD 288 per kit
 - URL: https://vivalr.com/products/humanin
-- Handling note: Cysteine-containing and prone to dimerisation: store lyophilised, prepare fresh, and read the reduced/oxidised ratio on the COA before starting.
+- Handling note: Cysteine-containing and prone to dimerisation: store lyophilized, prepare fresh, and read the reduced/oxidised ratio on the COA before starting.
 
 ### Tesamorelin
 - CAS: 218949-48-5 | Formula: C221H366N72O67S | MW: 5135.78 g/mol
