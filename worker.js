@@ -57,9 +57,104 @@ function legacyTarget(pathname, search) {
   return null;
 }
 
+
+const CONTACT_TO = "info@vivalr.com";
+const CONTACT_FROM = "POLYMER Website <website@vivalr.com>";
+
+function jsonRes(obj, status = 200) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+  });
+}
+
+function escHtml(v) {
+  return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+async function handleContact(request, env) {
+  if (request.method !== "POST") return jsonRes({ ok: false, error: "method" }, 405);
+
+  const origin = request.headers.get("origin") || "";
+  const host = request.headers.get("host") || "";
+  if (origin && host && origin.indexOf(host) === -1) return jsonRes({ ok: false, error: "origin" }, 403);
+
+  let data;
+  try {
+    const ct = request.headers.get("content-type") || "";
+    data = ct.indexOf("application/json") !== -1
+      ? await request.json()
+      : Object.fromEntries(await request.formData());
+  } catch (e) {
+    return jsonRes({ ok: false, error: "body" }, 400);
+  }
+
+  if (data.hp) return jsonRes({ ok: true });
+  const ts = Number(data.ts || 0);
+  if (ts && Date.now() - ts < 2500) return jsonRes({ ok: true });
+
+  const clean = function (v, max) {
+    return String(v == null ? "" : v).trim().slice(0, max || 500);
+  };
+  const name = clean(data.name, 120);
+  const email = clean(data.email, 200);
+  const whatsapp = clean(data.whatsapp, 60);
+  const qty = clean(data.quantity, 80);
+  const product = clean(data.product, 120);
+  const variant = clean(data.variant, 120);
+  const country = clean(data.country, 120);
+  const notes = clean(data.notes || data.message, 4000);
+
+  if (!name || (!email && !whatsapp) || !qty) return jsonRes({ ok: false, error: "required" }, 400);
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return jsonRes({ ok: false, error: "email" }, 400);
+
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  if (env.RATE_KV) {
+    const key = "rl:" + ip;
+    const cur = Number((await env.RATE_KV.get(key)) || 0);
+    if (cur >= 5) return jsonRes({ ok: false, error: "rate" }, 429);
+    await env.RATE_KV.put(key, String(cur + 1), { expirationTtl: 3600 });
+  }
+
+  if (!env.RESEND_API_KEY) return jsonRes({ ok: false, error: "not_configured" }, 503);
+
+  const rows = [
+    ["Name", name], ["Email", email], ["WhatsApp", whatsapp], ["Product", product],
+    ["Packaging", variant], ["Quantity", qty], ["Country", country], ["Notes", notes],
+  ].filter(function (r) { return r[1]; });
+
+  const subject = "New inquiry - " + (product || "Research peptides") + (qty ? " / " + qty : "");
+  const html = '<h2>New website inquiry</h2><table cellpadding="6" style="border-collapse:collapse;font:14px/1.45 Arial,sans-serif">' +
+    rows.map(function (r) {
+      return '<tr><td style="background:#f4f7fa;font-weight:600;vertical-align:top">' + escHtml(r[0]) +
+        '</td><td>' + escHtml(r[1]).replace(/\n/g, "<br>") + '</td></tr>';
+    }).join("") +
+    '</table><p style="color:#7a8794;font-size:12px">Sent from the contact form on vivalr.com</p>';
+  const text = rows.map(function (r) { return r[0] + ": " + r[1]; }).join("\n") +
+    "\n\nSent from the contact form on vivalr.com";
+
+  const payload = { from: CONTACT_FROM, to: [CONTACT_TO], subject: subject, html: html, text: text };
+  if (email) payload.reply_to = email;
+
+  const resp = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!resp.ok) {
+    const detail = await resp.text();
+    return jsonRes({ ok: false, error: "send", detail: detail.slice(0, 200) }, 502);
+  }
+  return jsonRes({ ok: true });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === "/api/contact") return handleContact(request, env);
 
     if (url.protocol === "http:") {
       return Response.redirect(APEX + url.pathname + url.search, 301);

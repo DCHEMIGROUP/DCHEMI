@@ -512,6 +512,21 @@
 
   function initInquiry() {
     $$('form[data-inquiry]').forEach(function (form) {
+      if (!form.elements.hp) {
+        var hpInput = document.createElement('input');
+        hpInput.type = 'hidden';
+        hpInput.name = 'hp';
+        hpInput.value = '';
+        form.appendChild(hpInput);
+      }
+      var startedAt = Date.now();
+      if (!form.elements.ts) {
+        var tsInput = document.createElement('input');
+        tsInput.type = 'hidden';
+        tsInput.name = 'ts';
+        tsInput.value = String(startedAt);
+        form.appendChild(tsInput);
+      }
       var card = form.closest('.form-card') || form.parentElement;
       var success = card && card.nextElementSibling && card.nextElementSibling.hasAttribute('data-success')
         ? card.nextElementSibling
@@ -542,18 +557,70 @@
         var mailto = 'mailto:' + SALES_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
         var waLink = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
 
-        if (success) {
+        var payload = {
+          name: name,
+          email: email,
+          whatsapp: wa,
+          quantity: qty,
+          product: form.elements.product ? form.elements.product.value : product,
+          variant: form.elements.variant ? form.elements.variant.value : '',
+          country: form.elements.country ? form.elements.country.value : '',
+          notes: form.elements.message ? form.elements.message.value : '',
+          hp: form.elements.hp ? form.elements.hp.value : '',
+          ts: form.elements.ts ? form.elements.ts.value : String(startedAt)
+        };
+
+        function showPanel(sent) {
+          if (!success) return;
           var mail = $('[data-mailto]', success);
           var wab = $('[data-wa]', success);
           var pre = $('[data-message-preview]', success);
           if (mail) mail.href = mailto;
           if (wab) wab.href = waLink;
           if (pre) pre.textContent = message;
+          var heading = $('h3', success);
+          var note = $('p', success);
+          if (heading) heading.textContent = sent ? 'Inquiry sent' : 'Your inquiry is ready to send';
+          if (note) note.textContent = sent
+            ? 'We have it on our side and will reply within one business day. The buttons below still work if you want a copy in your own mailbox.'
+            : 'The form could not reach our server just now. Choose a channel below: email opens a pre-filled draft, WhatsApp opens the chat with the full text.';
           success.hidden = false;
           success.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          var heading = $('h3', success);
           if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus({ preventScroll: true }); }
         }
+
+        var btn = form.querySelector('[type="submit"]');
+        var label = btn ? btn.textContent : '';
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+
+        fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+          .then(function (r) { return r.json().catch(function () { return { ok: false, error: 'network' }; }); })
+          .then(function (res) {
+            if (res && res.ok) {
+              if (errorBox) errorBox.hidden = true;
+              showPanel(true);
+            } else {
+              if (errorBox) {
+                errorBox.hidden = false;
+                errorBox.textContent = (res && res.error === 'rate')
+                  ? 'Too many attempts from this connection. Please use Email or WhatsApp below.'
+                  : 'We could not send the form automatically. Use Email or WhatsApp below — both carry the same text.';
+              }
+              showPanel(false);
+            }
+          })
+          .catch(function () {
+            if (errorBox) {
+              errorBox.hidden = false;
+              errorBox.textContent = 'Network error. Use Email or WhatsApp below — both carry the same text.';
+            }
+            showPanel(false);
+          })
+          .then(function () { if (btn) { btn.disabled = false; btn.textContent = label; } });
       });
     });
   }
