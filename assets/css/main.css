@@ -1051,3 +1051,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   cursor: default;
 }
 .footer-social-pending svg { width: 16px; height: 16px; }
+
+/* photoreal product vial in the hero */
+.pdp-visual .vial-photo {
+  height: clamp(320px, 36vw, 430px); width: auto;
+  filter: drop-shadow(0 16px 26px rgba(10, 42, 68, .16));
+}
+@media (max-width: 760px) { .pdp-visual .vial-photo { height: 300px; } }
