@@ -297,6 +297,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .prod-card:has(.stretched:focus-visible) { border-color: var(--cyan); }
 .prod-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; margin-bottom: .9rem; }
 .prod-card .vial-mini { width: 74px; height: 112px; flex: none; }
+.prod-card .vial-mini-photo { width: auto; height: 128px; object-fit: contain; flex: none; }
 .prod-card h3 { font-size: 1.06rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
 .prod-card .alias { font-size: .74rem; color: var(--muted-2); font-family: var(--mono); margin: 0 0 .6rem; }
 .prod-card .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: .85rem; }
@@ -1058,3 +1059,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   filter: drop-shadow(0 16px 26px rgba(10, 42, 68, .16));
 }
 @media (max-width: 760px) { .pdp-visual .vial-photo { height: 300px; } }
+
+@media (max-width: 560px) {
+  .prod-card .vial-mini-photo { height: 96px; }
+}
