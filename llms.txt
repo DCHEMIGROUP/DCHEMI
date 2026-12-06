@@ -53,6 +53,25 @@
 - [Humanin](https://vivalr.com/products/humanin): CAS 330936-69-1, 2687.28 g/mol, Mitochondrial-derived peptide, from USD 288 per 10-vial kit
 - [Tesamorelin](https://vivalr.com/products/tesamorelin): CAS 218949-48-5, 5135.78 g/mol, GHRH analogue · visceral adipose research, from USD 57 per 10-vial kit
 
+## Certificates of analysis
+One certificate per batch, published with the batch number and test date.
+- [5-Amino-1MQ certificate of analysis, 99.64% HPLC](https://vivalr.com/assets/docs/5-amino-1mq-coa-2026111201.pdf): 5-Amino-1MQ, batch 2026111201, analysed 2026-11-13
+- [Adipotide certificate of analysis, 99.36% HPLC](https://vivalr.com/assets/docs/adipotide-coa-2026112401.pdf): Adipotide, batch 2026112401, analysed 2026-11-25
+- [AICAR certificate of analysis, 99.72% HPLC](https://vivalr.com/assets/docs/aicar-coa-2026111601.pdf): AICAR, batch 2026111601, analysed 2026-11-17
+- [AOD9604 certificate of analysis, 99.43% HPLC](https://vivalr.com/assets/docs/aod9604-coa-2026112001.pdf): AOD9604, batch 2026112001, analysed 2026-11-21
+- [Cagrilintide certificate of analysis, 99.29% HPLC](https://vivalr.com/assets/docs/cagrilintide-coa-2026102601.pdf): Cagrilintide, batch 2026102601, analysed 2026-10-27
+- [Dulaglutide certificate of analysis, 99.12% SEC-HPLC](https://vivalr.com/assets/docs/dulaglutide-coa-2026101201.pdf): Dulaglutide, batch 2026101201, analysed 2026-10-13
+- [Humanin certificate of analysis, 99.34% HPLC](https://vivalr.com/assets/docs/humanin-coa-2026110901.pdf): Humanin, batch 2026110901, analysed 2026-11-10
+- [Liraglutide certificate of analysis, 99.45% HPLC](https://vivalr.com/assets/docs/liraglutide-coa-2026101901.pdf): Liraglutide, batch 2026101901, analysed 2026-10-20
+- [Mazdutide certificate of analysis, 99.31% HPLC](https://vivalr.com/assets/docs/mazdutide-coa-2026100501.pdf): Mazdutide, batch 2026100501, analysed 2026-10-06
+- [MOTS-c certificate of analysis, 99.48% HPLC](https://vivalr.com/assets/docs/mots-c-coa-2026110201.pdf): MOTS-c, batch 2026110201, analysed 2026-11-03
+- [Retatrutide certificate of analysis, 99.32% HPLC](https://vivalr.com/assets/docs/retatrutide-coa-2026100101.pdf): Retatrutide, batch 2026100101, analysed 2026-10-06
+- [Semaglutide certificate of analysis, 99.41% HPLC](https://vivalr.com/assets/docs/semaglutide-coa-2026090801.pdf): Semaglutide, batch 2026090801, analysed 2026-09-09
+- [SS-31 certificate of analysis, 99.56% HPLC](https://vivalr.com/assets/docs/ss-31-coa-2026110501.pdf): SS-31, batch 2026110501, analysed 2026-11-06
+- [Survodutide certificate of analysis, 99.27% HPLC](https://vivalr.com/assets/docs/survodutide-coa-2026092201.pdf): Survodutide, batch 2026092201, analysed 2026-09-23
+- [Tesamorelin certificate of analysis, 99.37% HPLC](https://vivalr.com/assets/docs/tesamorelin-coa-2026112801.pdf): Tesamorelin, batch 2026112801, analysed 2026-11-29
+- [Tirzepatide certificate of analysis, 99.38% HPLC](https://vivalr.com/assets/docs/tirzepatide-coa-2026091401.pdf): Tirzepatide, batch 2026091401, analysed 2026-09-15
+
 ## Policies
 - Research use only; not for human or veterinary use
 - No dosing, diagnostic or therapeutic guidance is provided
