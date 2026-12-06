@@ -84,7 +84,7 @@
       <p class="eyebrow">Product Research &middot; Reference Library</p>
       <h1 style="max-width:26ch">Liraglutide Research Material: Identity, Acylation and Analytical Records</h1>
       <p class="lead max-70">Liraglutide is 3751.20 Da and semaglutide is 4113.58. Comparing them by kit price without normalising for mass is the most common analytical error in this part of the catalogue.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 398 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 1194 words</p>
     </div>
   </section>
   <section class="section">
@@ -162,6 +162,108 @@ often dominate informal comparisons.</p>
 <p>As a lipidated analogue, liraglutide is stable as a lyophilised solid at −20 °C and less so in solution. The
 certificate describes the solid; the handling record describes what happened after. Keep the two together in the batch
 folder, as described in ../../reference/peptide-batch-documentation/.</p>
+
+<h2>Batch-to-batch expectations for an acylated analogue</h2>
+<p>Liraglutide's defining feature is the C16 fatty acid attached through a glutamate linker. Incomplete acylation
+produces a species that differs in mass and in behaviour, and it is the impurity a buyer should expect to see discussed
+on a competent certificate.</p>
+<table>
+  <thead><tr><th>Species</th><th>Approximate mass</th><th>Where it appears</th></tr></thead>
+  <tbody>
+    <tr><td>Liraglutide</td><td>3751.20 Da</td><td>Main peak</td></tr>
+    <tr><td>Non-acylated backbone</td><td>≈3510 Da</td><td>Earlier eluting peak</td></tr>
+    <tr><td>Oxidised form</td><td>+16 Da</td><td>Small shoulder, often unresolved</td></tr>
+    <tr><td>Deamidated form</td><td>+1 Da</td><td>Generally not resolved by intact mass</td></tr>
+  </tbody>
+</table>
+
+<h2>Strength ladder and study planning</h2>
+<p>Three strengths — 5, 10 and 30 mg — give a reasonable cost curve without the extremes of the tirzepatide ladder. A
+study consuming 3 mg per experiment can either buy 5 mg vials and accept the handling loss, or buy 30 mg vials and
+aliquot. The second is cheaper per milligram and demands a reliable aliquot step.</p>
+<table>
+  <thead><tr><th>Consumption</th><th>Configuration</th><th>Comment</th></tr></thead>
+  <tbody>
+    <tr><td>2–3 mg per experiment</td><td>5 mg vials</td><td>Simple, higher cost per mg</td></tr>
+    <tr><td>5 mg per experiment</td><td>10 mg vials</td><td>Balanced</td></tr>
+    <tr><td>8+ mg per experiment</td><td>30 mg vials</td><td>Lowest cost per mg, aliquot required</td></tr>
+  </tbody>
+</table>
+
+<h2>What to compare with semaglutide</h2>
+<p>The two are frequently evaluated side by side, and the comparison should be made on specifications rather than on
+reputation. Three fields do most of the work: mass, acyl chain length and price per milligram at the strength used. Where
+the strengths do not overlap, convert both to a price per milligram before drawing a conclusion.</p>
+<ul>
+  <li>Mass: 3751.20 versus 4113.58 Da.</li>
+  <li>Acyl chain: C16 versus C18.</li>
+  <li>Formulation and salt: confirm both, since net content differs.</li>
+</ul>
+
+<h2>Documentation for repeat orders</h2>
+<p>If the compound is used across several months, ask for a written statement that repeat batches will meet the same
+release criteria, and keep the certificates side by side. A supplier who can show three consecutive batches with stable
+purity and impurity profiles is demonstrating process control, which is worth more than a marginally lower price.</p>
+
+<h2>Procurement questions for an acylated analogue</h2>
+<p>Acylated peptides carry a specific impurity risk, and the questions below surface it before the order rather than after
+delivery.</p>
+<table>
+  <thead><tr><th>Question</th><th>Good answer</th></tr></thead>
+  <tbody>
+    <tr><td>Is the acylation confirmed by mass?</td><td>Yes, with the observed mass stated</td></tr>
+    <tr><td>Is the non-acylated species reported?</td><td>Yes, as an impurity or as an explicit absence</td></tr>
+    <tr><td>Is the salt form declared?</td><td>Yes, on the certificate</td></tr>
+    <tr><td>Is the water content measured?</td><td>Yes, with a method</td></tr>
+  </tbody>
+</table>
+
+<h2>Storage and solution handling</h2>
+<p>Lyophilised liraglutide is stable at −20 °C; solutions are less so and are prone to adsorption and slow aggregation.
+Where a protocol requires a stock solution, prepare small volumes and avoid repeated freeze-thaw. The certificate
+describes the solid, so the record of solution handling is the experiment's responsibility.</p>
+
+<h2>Using the compound as a comparator</h2>
+<p>When liraglutide is the older comparator in a GLP-1 study, document it to the same standard as the newer compound.
+Unequal documentation between arms is a common weakness in write-up, and it is easily avoided at the purchasing stage.</p>
+
+<h2>What to record about the acyl chain</h2>
+<p>Record the declared modification and the observed mass for each batch. If the mass shifts by a few hundred daltons
+between batches, the likely cause is acylation or a salt change, and either is worth a question before the material is
+used in a long study.</p>
+
+<h2>An acylation-focused checklist</h2>
+<p>Because incomplete acylation is the characteristic impurity for this class, the checklist is organised around it rather
+than around generic fields.</p>
+<table>
+  <thead><tr><th>Check</th><th>Why it matters here</th></tr></thead>
+  <tbody>
+    <tr><td>Observed mass near 3751.20 Da</td><td>Confirms the acylated form is dominant</td></tr>
+    <tr><td>Largest impurity reported</td><td>Non-acylated species is the expected contaminant</td></tr>
+    <tr><td>Chromatogram peak shape</td><td>A pre-peak cluster suggests incomplete acylation</td></tr>
+    <tr><td>Salt form declared</td><td>Mass interpretation</td></tr>
+    <tr><td>Water content</td><td>Net content</td></tr>
+  </tbody>
+</table>
+
+<h2>Comparing with semaglutide on equal terms</h2>
+<p>Where both compounds are used in one study, document them to the same standard. A comparison in which one arm has a
+complete certificate and the other has a summary is a comparison with a weakness that reviewers notice. Fix it at the
+purchase order stage, not at write-up.</p>
+
+<h2>Handling the three strengths</h2>
+<p>With 5, 10 and 30 mg available, the strength choice determines both cost per milligram and the number of openings.
+Record which strength was used for which experiment; if a study mixes strengths, the handling differences become a
+comparability variable worth noting.</p>
+
+<h2>One sentence for the purchase order</h2>
+<p>"Certificate to state the acylated species, the observed mass against 3751.20 Da, the largest single impurity and the
+salt form." That sentence prevents the most common documentation gap for a lipidated analogue.</p>
+
+<h2>Final note</h2>
+<p>For a lipidated analogue, the certificate's job is to show that the acylated species dominates and that the
+non-acylated form was measured. A purity figure without an impurity figure cannot do that job, so ask for both, and keep
+them with the batch.</p>
 
 <h2>Selected literature</h2><ul class="cite-list"><li><a href="https://pubmed.ncbi.nlm.nih.gov/33963681/" target="_blank" rel="noopener nofollow">Liraglutide pharmacokinetics and exposure-response in adolescents with obesity</a> — <em>Pediatr Obes</em>, 2021</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/40330819/" target="_blank" rel="noopener nofollow">A Comprehensive Review on the Pharmacokinetics and Drug-Drug Interactions of Approved GLP-1 Receptor Agonists and a Dual GLP-1/GIP Receptor Agonist</a> — <em>Drug Des Devel Ther</em>, 2025</li></ul><p class="tiny" style="color:var(--muted-2)">Reference list is provided for orientation only; nothing here is a clinical claim.</p>
         </article>

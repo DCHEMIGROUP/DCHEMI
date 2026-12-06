@@ -84,7 +84,7 @@
       <p class="eyebrow">Quality &amp; Documentation &middot; Reference Library</p>
       <h1 style="max-width:26ch">Water Content in Lyophilised Peptides: Why Karl Fischer Matters to Buyers</h1>
       <p class="lead max-70">A certificate can report 99.4% purity and still describe a vial that is 5% water. Only one of those numbers affects your concentration calculation.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 537 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 1107 words</p>
     </div>
   </section>
   <section class="section">
@@ -164,6 +164,74 @@ between 2% and 8% does not, and the scatter is a better predictor of variability
 </ul>
 <p>The last request is small and revealing: a supplier who can show three consecutive results is tracking the process,
 not just recording a number.</p>
+
+<h2>Water content as a process fingerprint</h2>
+<p>Across several batches of the same compound, water content behaves like a fingerprint of the drying process. A tight
+cluster suggests a controlled cycle; a wide scatter suggests variability that will show up elsewhere.</p>
+<table>
+  <thead><tr><th>Pattern</th><th>Interpretation</th><th>Action</th></tr></thead>
+  <tbody>
+    <tr><td>2.0–2.5% across batches</td><td>Controlled cycle and closure</td><td>None</td></tr>
+    <tr><td>2–6% scatter</td><td>Process variability</td><td>Ask what differs between batches</td></tr>
+    <tr><td>Rising trend over batches</td><td>Closure or storage issue</td><td>Request retest data</td></tr>
+    <tr><td>Above the stated limit</td><td>Out of specification</td><td>Reject or request replacement</td></tr>
+  </tbody>
+</table>
+
+<h2>The measurement itself</h2>
+<p>Karl Fischer requires a representative sample and a stable endpoint. Small samples at low water content are sensitive
+to handling, so a result should be read with its method in mind. Coulometric titration suits low-level measurements
+better than volumetric, and the certificate should say which was used.</p>
+
+<h2>Using the number in a calculation</h2>
+<p>Water is the first deduction from nominal fill, before counterions. Applying it correctly moves an estimate closer to
+the usable mass and makes cross-batch comparisons meaningful, as set out in
+../../reference/peptide-hplc-purity-vs-content/.</p>
+
+<h2>Reading a water result in context</h2>
+<p>Water content is a number with a method attached, and the method changes how the number should be read. Three cases
+cover most certificates.</p>
+<table>
+  <thead><tr><th>Method stated</th><th>What it means</th><th>Caveat</th></tr></thead>
+  <tbody>
+    <tr><td>Karl Fischer, volumetric</td><td>Water-specific</td><td>Sample size limits at low levels</td></tr>
+    <tr><td>Karl Fischer, coulometric</td><td>Water-specific, low level</td><td>Slower, better for trace moisture</td></tr>
+    <tr><td>Loss on drying</td><td>All volatiles</td><td>Overstates water if solvents remain</td></tr>
+  </tbody>
+</table>
+
+<h2>When to ask for a retest</h2>
+<p>Ask when the result is above the stated limit, when it is inconsistent with the previous batch, or when the certificate
+reports a limit without a result. A retest request is cheap and specific, and it usually gets a direct answer.</p>
+
+<h2>Why buyers overlook it</h2>
+<p>Water content does not appear in the marketing copy and rarely changes the headline purity figure, so it is easy to
+skip. It is also the number that most directly changes how much peptide is in the vial, which makes skipping it an
+expensive habit.</p>
+
+<h2>What to do with the number</h2>
+<p>Use it to correct mass, compare batches, and judge drying consistency. Three uses, one number, and a field that most
+buyers skip. Reading it takes a minute and prevents a class of quiet errors in concentration calculations.</p>
+
+<h2>Two calculations that use the number</h2>
+<p>Water content appears in two practical calculations, and both are worth doing explicitly.</p>
+<pre><code>Solid mass        = nominal fill x (1 - water fraction)
+Net peptide       = solid mass x content factor
+Concentration     = net peptide / reconstitution volume</code></pre>
+<p>With a 5 mg nominal fill, 5% water and a 0.85 content factor, net peptide is about 4.04 mg. Reconstituting in 5 mL
+gives roughly 0.81 mg/mL rather than the 1.0 mg/mL a nominal calculation would predict.</p>
+
+<h2>Where the number comes from</h2>
+<p>Karl Fischer at release, by the method stated on the certificate. Where a certificate gives a limit but no result, ask
+for the result: the limit is a specification, and the specification is not the measurement.</p>
+
+<h2>What to do next time</h2>
+<p>Ask for the water result alongside the purity figure, and use it in the mass calculation. It is the cheapest correction
+available and the most commonly skipped.</p>
+
+<h2>Final note</h2>
+<p>Water content is a small field with a large effect on concentration arithmetic. Ask for it, use it, and compare it
+across batches; the pattern across three batches says more about a supplier's drying process than any single result.</p>
 
 
         </article>

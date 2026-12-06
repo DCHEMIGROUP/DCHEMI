@@ -84,7 +84,7 @@
       <p class="eyebrow">Product Research &middot; Reference Library</p>
       <h1 style="max-width:26ch">AOD9604 Research Material: Fragment Identity, Modifications and Documentation</h1>
       <p class="lead max-70">AOD9604 is defined by where it starts and stops in the growth hormone sequence. Both boundaries matter, and only one of them is usually stated.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 10 min read &middot; 716 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 10 min read &middot; 1212 words</p>
     </div>
   </section>
   <section class="section">
@@ -186,6 +186,64 @@ why the price per milligram at the bottom of the ladder is several times the pri
 a trade designation. The defence is to require the sequence or the range on the certificate, and to compare the observed
 mass against the expected value for that range rather than against the product title. A certificate that names the
 fragment without its boundaries is not a complete identity document.</p>
+
+<h2>Reading a fragment certificate line by line</h2>
+<p>A fragment certificate is short, and that is an advantage: every field can be checked in a single pass. The fields
+below are the ones that carry information; the rest is boilerplate.</p>
+<table>
+  <thead><tr><th>Field</th><th>What a strong certificate shows</th><th>What to question</th></tr></thead>
+  <tbody>
+    <tr><td>Residue range</td><td>176-191 stated explicitly</td><td>A trade name only</td></tr>
+    <tr><td>Sequence</td><td>16 residues, one-letter code</td><td>Absent</td></tr>
+    <tr><td>Formula</td><td>C78H123N23O23S2</td><td>Formula for the free acid</td></tr>
+    <tr><td>Theoretical mass</td><td>Derivable from the formula</td><td>Rounded to the nearest hundred</td></tr>
+    <tr><td>Observed mass</td><td>Within stated tolerance</td><td>Absent, with a purity figure only</td></tr>
+    <tr><td>Purity</td><td>Result, method, wavelength</td><td>A specification restated as a result</td></tr>
+    <tr><td>Water</td><td>Measured percentage</td><td>Omitted</td></tr>
+  </tbody>
+</table>
+
+<h2>A worked identity check</h2>
+<p>Take a certificate reporting 1815.4 Da observed against 1815.10 theoretical. The difference is 0.3 Da, or about 0.017%,
+well inside a 0.1% window. That is consistent with the intended fragment. Now consider a certificate reporting 1652 Da:
+the difference is 163 Da, roughly one tyrosine residue, which suggests a fragment starting at 177 rather than 176. The
+arithmetic takes a minute and catches the single most common fragment error.</p>
+
+<h2>Ordering the strengths sensibly</h2>
+<p>The ladder runs from 1 mg to 15 mg, and the price per milligram at the bottom is several times the price at the top.
+For a programme that consumes 2 mg per experiment, the choice is between many small vials with high handling loss and
+fewer larger vials with a controlled aliquot step.</p>
+<table>
+  <thead><tr><th>Consumption</th><th>Configuration</th><th>Trade-off</th></tr></thead>
+  <tbody>
+    <tr><td>1 mg per experiment, occasional</td><td>1 mg vials</td><td>Highest cost per mg, no aliquot step</td></tr>
+    <tr><td>2 mg per experiment, regular</td><td>5 mg vials</td><td>Balanced; one aliquot per experiment</td></tr>
+    <tr><td>5 mg per experiment, frequent</td><td>15 mg vials</td><td>Lowest cost per mg; requires accurate splitting</td></tr>
+  </tbody>
+</table>
+
+<h2>Why AOD9604 is a useful supplier screening compound</h2>
+<p>Because the molecule is short, cheap and widely available, it is a low-risk way to test a new supplier's documentation
+discipline. Order one kit, check the certificate fields above, and see whether the chromatogram and mass spectrum arrive
+without prompting. A supplier who is sloppy on a 16-residue fragment will be sloppier on a 39-residue one, where the
+consequences are larger.</p>
+
+<h2>A short procurement checklist for fragments</h2>
+<p>Fragment purchases are usually small and frequent, which is exactly the pattern where documentation drifts. Five
+questions keep the standard consistent across orders.</p>
+<ol>
+  <li>Does the certificate state the residue range, not only a trade name?</li>
+  <li>Is the observed mass within 0.1% of 1815.10 Da?</li>
+  <li>Is the purity a result with a method, or a specification restated?</li>
+  <li>Is the C-terminal amide declared?</li>
+  <li>Is water content reported?</li>
+</ol>
+<p>Five questions, two minutes, and the answers belong in the batch record rather than an inbox.</p>
+
+<h2>When to accept a batch with a caveat</h2>
+<p>Not every gap is a rejection. A missing water figure can be accepted if the mass arithmetic is not critical to the
+assay; a missing mass cannot, because identity is the one thing a fragment certificate must establish. Sorting defects by
+consequence rather than by count keeps purchasing practical.</p>
 
 <h2>Selected literature</h2><ul class="cite-list"><li><a href="https://pubmed.ncbi.nlm.nih.gov/42395176/" target="_blank" rel="noopener nofollow">The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration</a> — <em>Front Endocrinol (Lausanne)</em>, 2026</li></ul><p class="tiny" style="color:var(--muted-2)">Reference list is provided for orientation only; nothing here is a clinical claim.</p>
         </article>

@@ -84,7 +84,7 @@
       <p class="eyebrow">Product Research &middot; Reference Library</p>
       <h1 style="max-width:26ch">5-Amino-1MQ Research Compound: A Small Molecule in a Peptide Catalogue</h1>
       <p class="lead max-70">Not everything in a peptide catalogue is a peptide. For a 295 Da molecule, counterions and water content change the arithmetic far more than for a 4 kDa chain.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 563 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 1257 words</p>
     </div>
   </section>
   <section class="section">
@@ -168,6 +168,94 @@ gain mass, which silently changes the concentration achieved from a weighed quan
 <p>At this molecular size the iodide is a large share of the mass, so two suppliers quoting the same nominal milligrams
 may deliver different amounts of active cation if their counterion differs. Compare on stated composition, not on vial
 weight, and ask for the counterion on the certificate before comparing prices.</p>
+
+<h2>Weighing a hygroscopic salt correctly</h2>
+<p>For a 295 Da hygroscopic salt, the difference between a correct and an incorrect weighing can be several percent, and
+the error is systematic rather than random. Four habits reduce it.</p>
+<table>
+  <thead><tr><th>Habit</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Equilibrate the vial to room temperature before opening</td><td>Prevents condensation on the powder</td></tr>
+    <tr><td>Weigh the working amount once, then reseal</td><td>Limits moisture uptake per opening</td></tr>
+    <tr><td>Use a closed balance enclosure</td><td>Reduces drafts and humidity effects</td></tr>
+    <tr><td>Record the opening date</td><td>Makes the storage history auditable</td></tr>
+  </tbody>
+</table>
+
+<h2>Calculation example</h2>
+<p>A protocol calls for a 1 mM solution of a 295.12 Da salt in 10 mL. The mass required is 2.95 mg of the salt as
+characterised. If the certificate reports 4% water and the weighing ignores it, the actual concentration is about 4%
+lower than intended. For a compound where the counterion is roughly a third of the mass, ignoring the salt form entirely
+would produce a far larger error.</p>
+<pre><code>Required concentration   1 mM
+Volume                   10 mL
+Molecular weight         295.12 g/mol
+Mass of salt             2.95 mg
+Adjust for water (4%)    3.07 mg weighed
+Adjust for counterion    as declared on the certificate</code></pre>
+
+<h2>What to check before ordering a second batch</h2>
+<ul>
+  <li>That the counterion on the new certificate is the same as the first batch.</li>
+  <li>That water content is in the same range, not double the previous batch.</li>
+  <li>That the identity evidence covers the counterion, not only the cation.</li>
+</ul>
+<p>A counterion change between batches is a silent formulation change. It is not necessarily a defect, but it is a
+comparability problem, and it belongs in the batch record.</p>
+
+<h2>Where this compound fits a programme</h2>
+<p>NAD⁺ metabolism studies often run alongside metabolic peptide work, and 5-Amino-1MQ is bought in small quantities for
+that purpose. Treat it as a small molecule throughout: specification, weighing, storage and documentation all follow
+small-molecule practice, even though it ships from the same catalogue.</p>
+
+<h2>Comparing two suppliers of a small-molecule salt</h2>
+<p>For a 295 Da compound, most of the price difference between suppliers sits in the analytical package rather than the
+chemistry. A comparison table keeps the two separate.</p>
+<table>
+  <thead><tr><th>Item</th><th>Supplier A</th><th>Supplier B</th></tr></thead>
+  <tbody>
+    <tr><td>Purity with method</td><td>Yes</td><td>Figure only</td></tr>
+    <tr><td>Counterion stated</td><td>Yes</td><td>No</td></tr>
+    <tr><td>Water content</td><td>Reported</td><td>Omitted</td></tr>
+    <tr><td>Residual solvents</td><td>Reported</td><td>Not stated</td></tr>
+    <tr><td>Price per gram</td><td>Higher</td><td>Lower</td></tr>
+  </tbody>
+</table>
+<p>The cheaper quote is not comparable until the counterion and water figures are known, because both change the amount of
+active cation delivered per gram.</p>
+
+<h2>Storage after opening</h2>
+<p>Reseal immediately, store with desiccant where available, and record the opening date. A hygroscopic salt that sits
+open on a bench gains mass and loses concentration accuracy, and the change is invisible without weighing.</p>
+
+<h2>Documenting a small-molecule purchase</h2>
+<p>Keep the same folder structure used for peptides: certificate, chromatogram, mass spectrum, receipt inspection. Add a
+counterion field to the register entry, since the salt is part of the identity and the mass. That single addition is what
+prevents a repeat batch from being treated as interchangeable when the counterion has changed.</p>
+
+<h2>Equivalents and concentration arithmetic</h2>
+<p>Because the counterion dominates the mass budget at this size, the arithmetic deserves writing down once. The table
+below shows the same nominal mass converted under three assumptions.</p>
+<table>
+  <thead><tr><th>Assumption</th><th>Active cation per 10 mg</th><th>Error versus nominal</th></tr></thead>
+  <tbody>
+    <tr><td>Nominal mass, no correction</td><td>10.0 mg</td><td>Reference</td></tr>
+    <tr><td>Corrected for 4% water</td><td>9.6 mg</td><td>−4%</td></tr>
+    <tr><td>Corrected for water and counterion share</td><td>≈6.2 mg</td><td>−38%</td></tr>
+  </tbody>
+</table>
+<p>The third row is the one that matters for a concentration-based protocol. It also explains why two suppliers quoting
+the same nominal milligrams can deliver materially different amounts of active compound if their salt differs.</p>
+
+<h2>What to write in the register</h2>
+<p>Record the compound, CAS, formula, salt form, water content and counterion basis. That entry is the reference for
+every future certificate, and it takes two minutes to create. Without it, each order is checked from scratch or not at
+all.</p>
+
+<h2>Storage and disposal of stock</h2>
+<p>Reseal under dry conditions, store away from light, and record opening dates. Where a batch is retired, note the reason
+so that a future order does not repeat the same choice. Small-molecule stock tends to persist in freezers long after a
+programme ends; a retirement record is what keeps the inventory honest.</p>
 
 <h2>Selected literature</h2><ul class="cite-list"><li><a href="https://pubmed.ncbi.nlm.nih.gov/40702186/" target="_blank" rel="noopener nofollow">NNMT inhibition in cancer-associated fibroblasts restores antitumour immunity</a> — <em>Nature</em>, 2025</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/40089784/" target="_blank" rel="noopener nofollow">NNMT promotes acquired EGFR-TKI resistance by forming EGR1 and lactate-mediated double positive feedback loops in non-small cell lung cancer</a> — <em>Mol Cancer</em>, 2025</li></ul><p class="tiny" style="color:var(--muted-2)">Reference list is provided for orientation only; nothing here is a clinical claim.</p>
         </article>

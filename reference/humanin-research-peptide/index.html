@@ -84,7 +84,7 @@
       <p class="eyebrow">Product Research &middot; Reference Library</p>
       <h1 style="max-width:26ch">Humanin Research Peptide: Sequence, Isoforms and Documentation</h1>
       <p class="lead max-70">Humanin is a family of isoforms as much as a single molecule. The catalogue material is the 24-residue form, and the certificate should say so.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 507 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 9 min read &middot; 1246 words</p>
     </div>
   </section>
   <section class="section">
@@ -168,6 +168,100 @@ release; the handling habits decide what remains months later.</p>
 <p>Humanin is one strength at a relatively high unit price, which means the comparison is between suppliers rather than
 between configurations. Ask for the batch number and certificate before payment, and check the sequence field. Where a
 supplier cannot state the form, the price is not comparable because the material may not be the same peptide.</p>
+
+<h2>Isoform confusion in practice</h2>
+<p>Humanin was described as a 24-residue peptide, and shorter forms have been reported in the literature. Commercial
+"humanin" can therefore refer to more than one entity, and the difference is invisible in a purity figure.</p>
+<table>
+  <thead><tr><th>Naming</th><th>What it should imply</th><th>Verification</th></tr></thead>
+  <tbody>
+    <tr><td>Humanin, 24 residues</td><td>The full-length catalogue peptide</td><td>Sequence and mass stated</td></tr>
+    <tr><td>Humanin (fragment)</td><td>A shorter sequence</td><td>Length and mass stated</td></tr>
+    <tr><td>Humanin analogue</td><td>A modified sequence</td><td>Modification described</td></tr>
+  </tbody>
+</table>
+
+<h2>Reading the certificate against the register</h2>
+<p>Four fields should match the register entry: sequence length, formula, theoretical mass and observed mass. If a
+certificate lists 2687.28 Da and 24 residues, it describes the catalogue peptide. If it lists a lower mass without a
+sequence, the buyer cannot tell which form is in the vial.</p>
+
+<h2>Comparability across a study</h2>
+<p>When humanin is one arm of a mitochondrial comparison, the other arms will have their own certificates. Keep the four
+identity fields for each compound side by side, so that a reviewer can see at a glance that the arms used material of
+comparable specification. That table is cheap to build and answers the question that always arrives at write-up.</p>
+<table>
+  <thead><tr><th>Compound</th><th>Mass</th><th>Residues</th><th>Identity evidence</th></tr></thead>
+  <tbody>
+    <tr><td>Humanin</td><td>2687.28 Da</td><td>24</td><td>Mass + sequence</td></tr>
+    <tr><td>MOTS-c</td><td>2174.60 Da</td><td>16</td><td>Mass + sequence</td></tr>
+    <tr><td>SS-31</td><td>639.79 Da</td><td>4</td><td>Mass + sequence</td></tr>
+  </tbody>
+</table>
+
+<h2>Storage discipline for a single-strength item</h2>
+<p>One strength means one vial size, which means every experiment draws from the same configuration. Split into
+single-use aliquots at first opening, label with batch and split date, and record the split in the inventory. The
+material is expensive enough that handling loss is worth controlling, and the disulfide makes repeated warming a poor
+idea.</p>
+
+<h2>What to put in the study file</h2>
+<p>For a peptide whose name covers more than one form, the study file should record the form explicitly. Four lines are
+enough.</p>
+<pre><code>Compound      Humanin, 24-residue form
+Mass          2687.28 Da (certificate)
+Batch         [batch number]
+Source        [supplier], certificate filed
+Handling      -20 C, split into single-use aliquots on [date]</code></pre>
+
+<h2>Comparability with the other mitochondrial peptides</h2>
+<p>Humanin, MOTS-c and SS-31 differ in mass by an order of magnitude, which makes molar comparison the only fair basis.
+Convert the mass of each material to micromoles before drawing conclusions about relative cost or relative quantity in an
+experiment. The conversion takes a minute and prevents a misleading comparison.</p>
+
+<h2>What a weak certificate looks like</h2>
+<p>A certificate that names the compound, reports a purity percentage and nothing else is weak for this peptide. The
+missing elements are sequence, mass and water content, and each answers a question the experiment will eventually raise.</p>
+
+<h2>A comparability note for the study file</h2>
+<p>When humanin is used across several months, record the batch and its mass in the study file at first use. If a second
+batch arrives, run it alongside a retained aliquot from the first under the same method and note the comparison. That
+one page is the difference between a defensible study and an unexplained result.</p>
+
+<h2>Building the identity entry</h2>
+<p>A register entry for this peptide should carry the fields that distinguish it from shorter isoforms, since that is the
+ambiguity the name creates.</p>
+<table>
+  <thead><tr><th>Field</th><th>Value</th><th>Verification</th></tr></thead>
+  <tbody>
+    <tr><td>Name and form</td><td>Humanin, 24-residue</td><td>Certificate states length</td></tr>
+    <tr><td>CAS</td><td>330936-69-1</td><td>Header check</td></tr>
+    <tr><td>Formula</td><td>C119H204N34O32S2</td><td>Header check</td></tr>
+    <tr><td>Mass</td><td>2687.28 Da</td><td>Observed value within tolerance</td></tr>
+    <tr><td>Structural feature</td><td>Disulfide bridge</td><td>Non-reducing method</td></tr>
+  </tbody>
+</table>
+
+<h2>Comparability across the mitochondrial set</h2>
+<p>When humanin is compared with MOTS-c and SS-31, the masses differ by factors of two and four, so molar planning is the
+only fair basis. Convert each purchase to micromoles before setting concentrations, and record the conversion in the study
+file so that a later reviewer can follow the reasoning.</p>
+
+<h2>What to ask before a repeat order</h2>
+<ul>
+  <li>Is the form still the 24-residue peptide, with the same sequence?</li>
+  <li>Will the certificate continue to state the sequence and mass?</li>
+  <li>Can two batches be compared side by side if the study spans a supplier change?</li>
+</ul>
+
+<h2>A closing checklist</h2>
+<p>Before accepting a humanin batch: confirm the 24-residue form, check the mass against 2687.28 Da, ask for the
+non-reducing chromatogram, and record the water content. Four checks, and each one addresses a way the name can mislead.</p>
+
+<h2>Final note</h2>
+<p>Humanin rewards a two-minute check: 24 residues, 2687.28 Da, a stated disulfide, and a water figure. Those four fields
+separate the catalogue peptide from a shorter isoform sold under a similar name, and they belong in the batch file rather
+than in a memory of the purchase.</p>
 
 <h2>Selected literature</h2><ul class="cite-list"><li><a href="https://pubmed.ncbi.nlm.nih.gov/33130077/" target="_blank" rel="noopener nofollow">Humanin: A mitochondrial-derived peptide in the treatment of apoptosis-related diseases</a> — <em>Life Sci</em>, 2021</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/32680738/" target="_blank" rel="noopener nofollow">Role of humanin, a mitochondrial-derived peptide, in cardiovascular disorders</a> — <em>Arch Cardiovasc Dis</em>, 2020</li></ul><p class="tiny" style="color:var(--muted-2)">Reference list is provided for orientation only; nothing here is a clinical claim.</p>
         </article>

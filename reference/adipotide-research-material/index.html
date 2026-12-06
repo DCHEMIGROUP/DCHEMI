@@ -84,7 +84,7 @@
       <p class="eyebrow">Product Research &middot; Reference Library</p>
       <h1 style="max-width:26ch">Adipotide Research Material: Chimeric Peptide Identity and Documentation</h1>
       <p class="lead max-70">Adipotide is two peptides joined by a linker. That structure produces a specific set of analytical risks, and a certificate that reports only a purity figure will not address them.</p>
-      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 10 min read &middot; 548 words</p>
+      <p class="tiny" style="margin-top:.9rem;color:var(--muted-2)">Published 2026-12-06 &middot; 10 min read &middot; 1329 words</p>
     </div>
   </section>
   <section class="section">
@@ -164,6 +164,99 @@ cannot produce a batch record they do not hold, which is why the first question 
 certificate exist — separates a manufacturer from an intermediary so reliably.</p>
 <p>Where a second source is unavailable, the mitigations are a retained sample and independent verification of any batch
 that is central to a publication, as described in ../../reference/verify-peptide-coa-independently/.</p>
+
+<h2>What a construct-level certificate must show</h2>
+<p>For a chimeric peptide, the certificate has to establish that both modules are present and joined. That is a different
+question from purity, and it needs different evidence.</p>
+<table>
+  <thead><tr><th>Evidence</th><th>What it establishes</th><th>What it cannot establish</th></tr></thead>
+  <tbody>
+    <tr><td>Intact mass near 2557.21 Da</td><td>Full construct present</td><td>Which residues are intact</td></tr>
+    <tr><td>Chromatogram with single main peak</td><td>No large population of partial constructs</td><td>Small amounts of co-eluting fragments</td></tr>
+    <tr><td>Largest single impurity figure</td><td>Scale of the main contaminant</td><td>Its identity</td></tr>
+    <tr><td>Peptide mapping, where available</td><td>Sequence coverage across both modules</td><td>Absolute quantity</td></tr>
+  </tbody>
+</table>
+
+<h2>Interpreting an impurity profile</h2>
+<p>Partial constructs elute earlier or later than the full molecule depending on their composition, and they often appear
+as a cluster rather than a single peak. A certificate reporting 97% purity with a broad pre-peak cluster is describing a
+different material from one reporting 97% with a clean profile, even though the headline number is identical.</p>
+<ul>
+  <li>Ask for the largest single impurity as a separate figure.</li>
+  <li>Ask whether the chromatogram shows peaks below the main peak that were integrated.</li>
+  <li>Where the cluster is substantial, ask whether it was identified.</li>
+</ul>
+
+<h2>Handling and solubility in practice</h2>
+<p>Constructs that contain a cell-penetrating sequence can adsorb to plastic and to filter membranes. The practical
+consequences are a lower-than-expected concentration in solution and a loss that is easy to misattribute to the material
+rather than the handling. Low-binding tubes and a check of the supplier's handling note are the sensible defaults.</p>
+
+<h2>A procurement decision framework</h2>
+<table>
+  <thead><tr><th>Situation</th><th>Action</th></tr></thead>
+  <tbody>
+    <tr><td>First purchase, niche compound</td><td>Small kit, full document request, retained sample</td></tr>
+    <tr><td>Certificate lacks mass</td><td>Ask for the spectrum before payment</td></tr>
+    <tr><td>Partial constructs visible</td><td>Ask what they are; compare with the specification</td></tr>
+    <tr><td>Publication-critical batch</td><td>Independent verification with a sealed retained vial</td></tr>
+  </tbody>
+</table>
+
+<h2>Working with a single-source construct</h2>
+<p>Niche constructs usually have one manufacturer and several resellers, and the reseller's certificate is only as good
+as the manufacturer's paperwork. Three practices reduce the risk.</p>
+<ul>
+  <li>Ask the reseller to name the manufacturing site, in writing, before the order.</li>
+  <li>Request the certificate for the specific batch, not a generic specimen.</li>
+  <li>Retain a sealed vial from every batch used in a study.</li>
+</ul>
+
+<h2>Interpreting a broad chromatogram</h2>
+<p>A chimeric construct often shows a broader main peak than a linear peptide of similar length, because the two modules
+can adopt more than one conformation and because the linker adds flexibility. The question is whether the breadth is
+consistent between batches. A change in peak shape between two certificates is more informative than the absolute width
+of either.</p>
+
+<h2>Documentation for a publication</h2>
+<p>If the construct appears in a paper, the methods section will describe the material and cite the supplier. Keep the
+certificate, the batch number and the receipt record together so that a reviewer request for the supplier's documentation
+can be answered without a search.</p>
+
+<h2>Three questions before a repeat order</h2>
+<p>Once a construct has been bought once, the second order is where comparability is decided. Ask three questions and keep
+the answers with the batch file.</p>
+<ul>
+  <li>Is the same construct being synthesised, with the same linker chemistry?</li>
+  <li>Will the certificate report the same fields as the first batch?</li>
+  <li>What is the lead time for a repeat run, as opposed to the first run?</li>
+</ul>
+<p>Answers that match the first order are a supply arrangement. Answers that diverge are a new product.</p>
+
+<h2>What the certificate should look like, in full</h2>
+<p>A complete certificate for a chimeric construct has eight fields. Where one is missing, the buyer knows exactly what
+to ask for, which is more useful than a general sense that the document is thin.</p>
+<table>
+  <thead><tr><th>#</th><th>Field</th><th>Acceptable content</th><th>If missing</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Batch number</td><td>Unique, printed on the label</td><td>Chain broken at receipt</td></tr>
+    <tr><td>2</td><td>Construct description</td><td>Homing motif + linker + effector module</td><td>Identity unclear</td></tr>
+    <tr><td>3</td><td>Formula</td><td>C111H206N36O28S2</td><td>Mass cannot be checked</td></tr>
+    <tr><td>4</td><td>Theoretical mass</td><td>Derived from the formula</td><td>Observed value meaningless</td></tr>
+    <tr><td>5</td><td>Observed mass</td><td>Within stated tolerance</td><td>No identity evidence</td></tr>
+    <tr><td>6</td><td>Purity and method</td><td>Result, column, gradient, wavelength</td><td>Not reproducible</td></tr>
+    <tr><td>7</td><td>Largest impurity</td><td>Separate figure</td><td>Partial constructs invisible</td></tr>
+    <tr><td>8</td><td>Water content</td><td>Karl Fischer result</td><td>Net content unknown</td></tr>
+  </tbody>
+</table>
+<p>Eight fields, one page, and a buyer can decide in five minutes whether the batch is worth accepting. The same eight
+fields work for any construct, which is why the checklist is worth keeping once rather than rebuilding per order.</p>
+
+<h2>Working with a reseller on a niche construct</h2>
+<p>When the material comes through an intermediary, two of the eight fields usually arrive second-hand: the batch record
+and the impurity figure. Ask for the manufacturer's certificate rather than a retailer's summary, and if only a summary
+is available, record that fact in the batch file. A documented limitation is manageable; an undocumented one is not.</p>
 
 
         </article>
