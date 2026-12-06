@@ -245,6 +245,9 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .hero-proof div { font-size: .8rem; color: var(--muted); }
 .hero-proof strong { display: block; font-size: 1.28rem; color: var(--navy-deep); letter-spacing: -.02em; }
 .hero-visual { position: relative; display: flex; align-items: center; justify-content: center; min-height: 380px; }
+.hero-visual img.vial-hero { width: 100%; max-width: 430px; height: auto; mix-blend-mode: multiply; filter: none; }
+@media (max-width: 940px) { .hero-visual img.vial-hero { max-width: 320px; } }
+@media (max-width: 560px) { .hero-visual img.vial-hero { max-width: 260px; } }
 .hero-visual .vial-hero { width: 100%; max-width: 430px; height: auto; filter: drop-shadow(0 26px 40px rgba(10, 42, 68, .18)); }
 .hero-badge {
   position: absolute; background: #fff; border: 1px solid var(--line);
