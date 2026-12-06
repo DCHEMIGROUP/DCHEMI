@@ -27,8 +27,15 @@
 - [About](https://vivalr.com/about) | [Contact](https://vivalr.com/contact)
 
 ## Guides and comparisons
+- [How to read a peptide COA](https://vivalr.com/guides/how-to-read-a-peptide-coa)
+- [Peptide storage and reconstitution](https://vivalr.com/guides/peptide-storage-and-reconstitution)
+- [GLP-1 vs GIP vs glucagon](https://vivalr.com/guides/glp1-vs-gip-vs-glucagon)
+- [Tirzepatide vs retatrutide](https://vivalr.com/vs/tirzepatide-vs-retatrutide)
+- [Semaglutide vs tirzepatide](https://vivalr.com/vs/semaglutide-vs-tirzepatide)
+- [Cagrilintide vs CagriSema](https://vivalr.com/vs/cagrilintide-vs-cagrisema)
+
 ## Reference Library
-Procurement, identity and quality-documentation articles for laboratory buyers.
+Procurement, identity and quality-documentation articles for laboratory buyers: https://vivalr.com/reference
 - [How to evaluate a peptide supplier before the first order](https://vivalr.com/reference/evaluating-a-peptide-supplier/): Four documents, six questions and one 30-minute checklist that separate a stocked, documented supplier from a forwarder with a website.
 - [What actually drives bulk peptide pricing](https://vivalr.com/reference/bulk-peptide-pricing/): The cost stack behind a per-vial price — synthesis, purification, lyophilisation, QC, packaging, freight — and why two quotes for the same compound can differ by three times.
 - [Batch numbers, retests and traceability](https://vivalr.com/reference/batch-numbers-and-traceability/): What a batch number encodes, how retest dates work, and the five documents a procurement team should retain for every shipment.
@@ -72,13 +79,6 @@ Procurement, identity and quality-documentation articles for laboratory buyers.
 - [Remote and On-Site Supplier Audits for Peptide Manufacturers](https://vivalr.com/reference/peptide-supplier-audits-remote-onsite/): Most buyers never visit a plant. A structured remote audit gets most of the value at a fraction of the cost.
 - [Temperature Excursions in Peptide Shipments: Assessment and Documentation](https://vivalr.com/reference/peptide-temperature-excursion-assessment/): A warm parcel is not automatically a lost batch. The decision needs evidence and a written rationale, not a guess.
 - [Single-Source Risk: Qualifying a Second Peptide Supplier Without Duplicating Work](https://vivalr.com/reference/single-source-risk-second-source-qualification/): Single-sourcing is a schedule risk, not a price risk. A lightweight second-source programme that actually gets used.
-
-- [How to read a peptide COA](https://vivalr.com/guides/how-to-read-a-peptide-coa)
-- [Peptide storage and reconstitution](https://vivalr.com/guides/peptide-storage-and-reconstitution)
-- [GLP-1 vs GIP vs glucagon](https://vivalr.com/guides/glp1-vs-gip-vs-glucagon)
-- [Tirzepatide vs retatrutide](https://vivalr.com/vs/tirzepatide-vs-retatrutide)
-- [Semaglutide vs tirzepatide](https://vivalr.com/vs/semaglutide-vs-tirzepatide)
-- [Cagrilintide vs CagriSema](https://vivalr.com/vs/cagrilintide-vs-cagrisema)
 
 ## Catalogue
 - [Semaglutide](https://vivalr.com/products/semaglutide): CAS 910463-68-2, 4113.58 g/mol, GLP-1 receptor agonist, from USD 25 per 10-vial kit
