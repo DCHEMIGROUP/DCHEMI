@@ -27,6 +27,7 @@
 - [About](https://vivalr.com/about) | [Contact](https://vivalr.com/contact)
 
 ## Guides and comparisons
+- [Reference Library](https://vivalr.com/reference): procurement and batch-documentation articles
 - [How to read a peptide COA](https://vivalr.com/guides/how-to-read-a-peptide-coa)
 - [Peptide storage and reconstitution](https://vivalr.com/guides/peptide-storage-and-reconstitution)
 - [GLP-1 vs GIP vs glucagon](https://vivalr.com/guides/glp1-vs-gip-vs-glucagon)
