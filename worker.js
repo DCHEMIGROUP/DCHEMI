@@ -162,6 +162,19 @@ export default {
     if (url.hostname === "www." + HOST) {
       return Response.redirect(APEX + url.pathname + url.search, 301);
     }
+    // Hard gate: only the apex serves the site. Any other hostname (workers.dev,
+    // pages.dev, a parked .dev or .io domain, a staging alias) gets a 404 with
+    // noindex so it can never become a duplicate of vivalr.com.
+    if (url.hostname !== HOST) {
+      return new Response("404 Not Found", {
+        status: 404,
+        headers: {
+          "content-type": "text/plain; charset=utf-8",
+          "x-robots-tag": "noindex, nofollow",
+          "cache-control": "no-store",
+        },
+      });
+    }
 
     // /reference is the canonical entry for the library; the slash form is redirected.
     if (url.pathname === "/reference/") {
