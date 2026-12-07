@@ -193,14 +193,16 @@
     }
     function qtyValue() {
       var n = parseInt(qty.value, 10);
-      if (!isFinite(n) || n < 1) n = 1;
-      if (n > 999) n = 999;
+      if (!isFinite(n) || n < 10) n = 10;
+      n = Math.round(n / 10) * 10;
+      if (n > 9990) n = 9990;
       return n;
     }
     function refresh() {
       var c = current(), n = qtyValue();
-      if (total) total.textContent = money(c.price * n);
+      var kits = n / 10;
       if (unit) unit.textContent = '$' + c.perVial + ' / vial';
+      if (total) total.textContent = n + ' vials \u00d7 $' + c.perVial + ' = ' + money(c.price * kits);
       var card = document.querySelector('.pdp-price-card');
       if (card) {
         var labelEl = card.querySelector('[data-variant-label]');
@@ -248,21 +250,21 @@
     qty.addEventListener('blur', function () { qty.value = String(qtyValue()); refresh(); });
     $$('[data-step]', box).forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var step = parseInt(btn.getAttribute('data-step'), 10) || 1;
-        qty.value = String(Math.max(1, Math.min(999, qtyValue() + step)));
+        var step = parseInt(btn.getAttribute('data-step'), 10) || 10;
+        qty.value = String(Math.max(10, Math.min(9990, qtyValue() + step)));
         refresh();
       });
     });
     var addBtn = $('[data-add-quote]', box);
     if (addBtn) {
       addBtn.addEventListener('click', function () {
-        var c = current(), n = qtyValue();
+        var c = current(), n = qtyValue(), kits = n / 10;
         addToCart({
           slug: box.getAttribute('data-slug'), name: box.getAttribute('data-name'),
-          label: c.label, price: c.price, qty: n
+          label: c.label, price: c.price, qty: kits
         });
         if (status) {
-          status.innerHTML = 'Added <b>' + n + ' &times; ' + c.label + '</b> to your inquiry. ' +
+          status.innerHTML = 'Added <b>' + n + ' vials (' + kits + (kits === 1 ? ' kit' : ' kits') + ') of ' + c.label + '</b> to your inquiry. ' +
             '<a href="' + box.getAttribute('data-quote-url') + '">Review &amp; send &rarr;</a>';
           status.hidden = false;
         }
