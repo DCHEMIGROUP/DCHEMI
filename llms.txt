@@ -19,7 +19,7 @@
 
 ## Core pages
 - [Home](https://vivalr.com/): portfolio overview, QC standard and inquiry process
-- [Catalogue](https://vivalr.com/products/): all 17 compounds with CAS numbers and USD kit pricing
+- [Catalogue](https://vivalr.com/products): all 17 compounds with CAS numbers and USD kit pricing
 - [Compare](https://vivalr.com/compare): receptors, molecular weight, half-life and price side by side
 - [Quality control](https://vivalr.com/quality-control): HPLC and ESI-MS release criteria, COA contents
 - [Documentation](https://vivalr.com/documentation): batch COAs, third-party reports, notices and articles
