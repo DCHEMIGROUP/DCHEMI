@@ -84,6 +84,7 @@ Procurement, identity and quality-documentation articles for laboratory buyers: 
 - [Peptide Solubility and Solvent Selection: A Practical Screening Protocol](https://vivalr.com/reference/peptide-solubility-and-solvent-selection/): Solubility failures are usually a screening problem, not a property of the compound. A stepwise protocol that separates dissolution, aggregation and adsorption.
 - [Lyophilised Peptide Cake Quality: What Appearance Tells a Buyer](https://vivalr.com/reference/peptide-lyophilisation-cake-quality/): The cake is a process record you can see. Collapse, meltback and shrinkage are visible signals that the drying cycle or the formulation needs a question.
 - [Research Use Only Labelling: What the RUO Statement Does and Does Not Do](https://vivalr.com/reference/research-use-only-labelling-compliance/): RUO is a statement of intended use, not a regulatory status. What the label must contain, what it does not change, and how procurement should document it.
+- [Biased Agonism at the Incretin Receptors: Functional Selectivity in Metabolic Research](https://vivalr.com/reference/incretin-receptor-biased-agonism/): Two agonists can occupy the same receptor and produce different downstream outcomes. The pharmacology, the structural evidence and the measurement problems behind incretin biased agonism.
 
 ## Catalogue
 - [Semaglutide](https://vivalr.com/products/semaglutide): CAS 910463-68-2, 4113.58 g/mol, GLP-1 receptor agonist, from USD 25 per 10-vial kit
