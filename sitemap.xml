@@ -493,6 +493,30 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://vivalr.com/reference/ampk-energy-sensing-mechanisms/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/mitochondrial-derived-peptides-membrane-biology/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/peptide-acylation-albumin-binding/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/mass-spectrometry-lipidated-peptides/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://vivalr.com/privacy</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
