@@ -637,6 +637,36 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://vivalr.com/reference/assay-interference-from-peptides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/particle-formation-in-peptide-solutions/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/reporting-peptide-methods-in-publications/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/automated-liquid-handling-peptides/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/forced-degradation-study-design/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://vivalr.com/privacy</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>yearly</changefreq>
