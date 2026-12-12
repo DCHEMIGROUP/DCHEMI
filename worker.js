@@ -2,7 +2,7 @@
 const APEX = "https://vivalr.com";
 const HOST = "vivalr.com";
 
-const NEW_PATHS = new Set(["/", "/404", "/about", "/catalog", "/chemical-sourcing", "/compare", "/contact", "/documentation", "/guides/", "/guides/glp1-vs-gip-vs-glucagon", "/guides/how-to-read-a-peptide-coa", "/guides/peptide-storage-and-reconstitution", "/privacy", "/products", "/products/5-amino-1mq", "/products/adipotide", "/products/aicar", "/products/aod9604", "/products/cagrilintide", "/products/cagrisema", "/products/dulaglutide", "/products/humanin", "/products/liraglutide", "/products/mazdutide", "/products/mots-c", "/products/retatrutide", "/products/semaglutide", "/products/ss-31", "/products/survodutide", "/products/tesamorelin", "/products/tirzepatide", "/quality-control", "/quote", "/reference", "/reference/5-amino-1mq-research-compound/", "/reference/adipotide-research-material/", "/reference/aicar-research-compound/", "/reference/aod9604-research-material/", "/reference/batch-numbers-and-traceability/", "/reference/budgeting-a-peptide-research-programme/", "/reference/bulk-peptide-pricing/", "/reference/cagrilintide-research-material/", "/reference/cagrisema-research-blend/", "/reference/compare-peptide-supplier-quotes/", "/reference/cross-border-research-peptide-procurement/", "/reference/custom-peptide-synthesis-brief/", "/reference/dulaglutide-research-material/", "/reference/evaluating-a-peptide-supplier/", "/reference/humanin-research-peptide/", "/reference/liraglutide-research-material/", "/reference/mazdutide-research-compound/", "/reference/mots-c-research-peptide/", "/reference/peptide-batch-documentation/", "/reference/peptide-endotoxin-and-sterility-testing/", "/reference/peptide-grades-research-gmp-reference/", "/reference/peptide-hplc-purity-vs-content/", "/reference/peptide-identity-verification/", "/reference/peptide-inventory-management-laboratory/", "/reference/peptide-lyophilisation-cake-quality/", "/reference/peptide-oos-and-deviation-handling/", "/reference/peptide-packaging-and-fill-configurations/", "/reference/peptide-product-specification-sheet/", "/reference/peptide-quality-documentation/", "/reference/peptide-reference-standards-retention/", "/reference/peptide-salt-forms-tfa-acetate/", "/reference/peptide-solubility-and-solvent-selection/", "/reference/peptide-stability-and-retest-dating/", "/reference/peptide-storage-shipping-documentation/", "/reference/peptide-supplier-audits-remote-onsite/", "/reference/peptide-supplier-qualification/", "/reference/peptide-temperature-excursion-assessment/", "/reference/peptide-water-content-karl-fischer/", "/reference/research-peptide-procurement-checklist/", "/reference/research-use-only-labelling-compliance/", "/reference/retatrutide-research-compound/", "/reference/semaglutide-research-compound/", "/reference/single-source-risk-second-source-qualification/", "/reference/ss-31-research-peptide/", "/reference/survodutide-research-material/", "/reference/tesamorelin-research-material/", "/reference/tirzepatide-research-material/", "/reference/verify-peptide-coa-independently/", "/vs/cagrilintide-vs-cagrisema", "/vs/semaglutide-vs-tirzepatide", "/vs/tirzepatide-vs-retatrutide"]);
+const NEW_PATHS = new Set(["/", "/404", "/about", "/catalog", "/chemical-sourcing", "/compare", "/contact", "/documentation", "/guides/", "/guides/glp1-vs-gip-vs-glucagon", "/guides/how-to-read-a-peptide-coa", "/guides/peptide-storage-and-reconstitution", "/privacy", "/products", "/products/5-amino-1mq", "/products/adipotide", "/products/aicar", "/products/aod9604", "/products/cagrilintide", "/products/cagrisema", "/products/dulaglutide", "/products/humanin", "/products/liraglutide", "/products/mazdutide", "/products/mots-c", "/products/retatrutide", "/products/semaglutide", "/products/ss-31", "/products/survodutide", "/products/tesamorelin", "/products/tirzepatide", "/quality-control", "/quote", "/reference", "/reference/5-amino-1mq-research-compound/", "/reference/adipotide-research-material/", "/reference/aicar-research-compound/", "/reference/ampk-energy-sensing-mechanisms/", "/reference/aod9604-research-material/", "/reference/assay-buffer-selection-for-peptides/", "/reference/assay-interference-from-peptides/", "/reference/automated-liquid-handling-peptides/", "/reference/batch-numbers-and-traceability/", "/reference/budgeting-a-peptide-research-programme/", "/reference/bulk-peptide-pricing/", "/reference/cagrilintide-research-material/", "/reference/cagrisema-research-blend/", "/reference/cold-storage-capacity-and-monitoring/", "/reference/compare-peptide-supplier-quotes/", "/reference/consignment-and-vendor-managed-inventory/", "/reference/contract-lab-selection-and-method-transfer/", "/reference/counterfeit-grey-market-peptide-verification/", "/reference/cross-border-research-peptide-procurement/", "/reference/custom-peptide-synthesis-brief/", "/reference/dulaglutide-research-material/", "/reference/evaluating-a-peptide-supplier/", "/reference/fc-fusion-proteins-in-research/", "/reference/forced-degradation-study-design/", "/reference/humanin-research-peptide/", "/reference/import-permits-and-end-user-certificates/", "/reference/incoterms-landed-cost-research-peptides/", "/reference/incretin-receptor-biased-agonism/", "/reference/liraglutide-research-material/", "/reference/mass-spectrometry-lipidated-peptides/", "/reference/mazdutide-research-compound/", "/reference/mitochondrial-derived-peptides-membrane-biology/", "/reference/moq-and-kit-configuration-negotiation/", "/reference/mots-c-research-peptide/", "/reference/multi-component-peptide-blends/", "/reference/out-of-spec-claims-and-replacement/", "/reference/particle-formation-in-peptide-solutions/", "/reference/peptide-acylation-albumin-binding/", "/reference/peptide-batch-documentation/", "/reference/peptide-endotoxin-and-sterility-testing/", "/reference/peptide-grades-research-gmp-reference/", "/reference/peptide-hplc-purity-vs-content/", "/reference/peptide-identity-verification/", "/reference/peptide-inventory-management-laboratory/", "/reference/peptide-lyophilisation-cake-quality/", "/reference/peptide-molarity-and-dilution-math/", "/reference/peptide-oos-and-deviation-handling/", "/reference/peptide-packaging-and-fill-configurations/", "/reference/peptide-payment-terms-fraud-controls/", "/reference/peptide-product-specification-sheet/", "/reference/peptide-quality-documentation/", "/reference/peptide-quantification-methods-comparison/", "/reference/peptide-reference-standards-retention/", "/reference/peptide-salt-forms-tfa-acetate/", "/reference/peptide-sequence-and-modification-reference/", "/reference/peptide-solubility-and-solvent-selection/", "/reference/peptide-stability-and-retest-dating/", "/reference/peptide-stability-in-cell-culture-media/", "/reference/peptide-storage-matrix-by-compound/", "/reference/peptide-storage-shipping-documentation/", "/reference/peptide-supplier-audits-remote-onsite/", "/reference/peptide-supplier-qualification/", "/reference/peptide-temperature-excursion-assessment/", "/reference/peptide-water-content-karl-fischer/", "/reference/per-assay-cost-planning-across-compounds/", "/reference/pilot-lot-qualification-scale-up/", "/reference/reconstitution-water-quality/", "/reference/reporting-peptide-methods-in-publications/", "/reference/research-material-disposal-and-waste/", "/reference/research-peptide-procurement-checklist/", "/reference/research-use-only-labelling-compliance/", "/reference/retatrutide-research-compound/", "/reference/semaglutide-research-compound/", "/reference/single-source-risk-second-source-qualification/", "/reference/small-molecules-in-a-peptide-catalogue/", "/reference/ss-31-research-peptide/", "/reference/supplier-change-notification-quality-agreement/", "/reference/supplier-performance-scorecard/", "/reference/survodutide-research-material/", "/reference/tender-and-framework-agreements-research-peptides/", "/reference/tesamorelin-research-material/", "/reference/tirzepatide-research-material/", "/reference/verify-peptide-coa-independently/", "/vs/cagrilintide-vs-cagrisema", "/vs/semaglutide-vs-tirzepatide", "/vs/tirzepatide-vs-retatrutide"]);
 
 // Old WooCommerce product IDs whose molecule exists in the new catalogue.
 const PRODUCT_MAP = {
@@ -38,7 +38,7 @@ function legacyTarget(pathname, search) {
   if (clean === "/about-us") return "/about";
   if (clean === "/contact-us") return "/contact";
   if (clean === "/shop" || clean === "/products") return "/products/";
-  if (clean === "/blog" || clean.startsWith("/blog/")) return "/guides/";
+  if (clean === "/blog" || clean.startsWith("/blog/")) return "/guides";
   if (clean.startsWith("/category/") || clean.startsWith("/product-category/") ||
       clean.startsWith("/product-tag/") || clean.startsWith("/tag/") ||
       clean.startsWith("/author/")) return "/products/";
@@ -52,11 +52,42 @@ function legacyTarget(pathname, search) {
   const qp = new URLSearchParams(search || "").get("p");
   if (qp && /^\d+$/.test(qp)) return PRODUCT_MAP[qp] || "/chemical-sourcing";
 
-  if (/^\/[a-z0-9][a-z0-9-]*\/?$/i.test(clean) && clean.split("-").length > 1) return "/guides/";
+  // Legacy single-segment URLs map to the matching reference article when one exists.
+  // Anything else falls through to the asset layer and returns a real 404.
+  if (LEGACY_ARTICLE[clean]) return LEGACY_ARTICLE[clean];
 
   return null;
 }
 
+
+const LEGACY_ARTICLE = {
+  "/evaluating-a-peptide-supplier": "/reference/evaluating-a-peptide-supplier/",
+  "/bulk-peptide-pricing": "/reference/bulk-peptide-pricing/",
+  "/batch-numbers-and-traceability": "/reference/batch-numbers-and-traceability/",
+  "/peptide-supplier-qualification": "/reference/peptide-supplier-qualification/",
+  "/compare-peptide-supplier-quotes": "/reference/compare-peptide-supplier-quotes/",
+  "/peptide-batch-documentation": "/reference/peptide-batch-documentation/",
+  "/peptide-identity-verification": "/reference/peptide-identity-verification/",
+  "/cross-border-research-peptide-procurement": "/reference/cross-border-research-peptide-procurement/",
+  "/peptide-quality-documentation": "/reference/peptide-quality-documentation/",
+  "/peptide-product-specification-sheet": "/reference/peptide-product-specification-sheet/",
+  "/peptide-hplc-purity-vs-content": "/reference/peptide-hplc-purity-vs-content/",
+  "/peptide-storage-shipping-documentation": "/reference/peptide-storage-shipping-documentation/",
+  "/research-peptide-procurement-checklist": "/reference/research-peptide-procurement-checklist/",
+  "/verify-peptide-coa-independently": "/reference/verify-peptide-coa-independently/",
+  "/peptide-grades-research-gmp-reference": "/reference/peptide-grades-research-gmp-reference/",
+  "/peptide-stability-and-retest-dating": "/reference/peptide-stability-and-retest-dating/",
+  "/peptide-oos-and-deviation-handling": "/reference/peptide-oos-and-deviation-handling/",
+  "/peptide-reference-standards-retention": "/reference/peptide-reference-standards-retention/",
+  "/peptide-water-content-karl-fischer": "/reference/peptide-water-content-karl-fischer/",
+  "/peptide-packaging-and-fill-configurations": "/reference/peptide-packaging-and-fill-configurations/",
+  "/budgeting-a-peptide-research-programme": "/reference/budgeting-a-peptide-research-programme/",
+  "/peptide-inventory-management-laboratory": "/reference/peptide-inventory-management-laboratory/",
+  "/custom-peptide-synthesis-brief": "/reference/custom-peptide-synthesis-brief/",
+  "/peptide-supplier-audits-remote-onsite": "/reference/peptide-supplier-audits-remote-onsite/",
+  "/peptide-temperature-excursion-assessment": "/reference/peptide-temperature-excursion-assessment/",
+  "/single-source-risk-second-source-qualification": "/reference/single-source-risk-second-source-qualification/",
+};
 
 const CONTACT_TO = "dchemi@yeah.net";
 const CONTACT_FROM = "POLYMER Website <website@vivalr.com>";
