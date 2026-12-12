@@ -697,6 +697,36 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://vivalr.com/reference/nad-metabolism-biosynthesis-and-measurement/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/measuring-mitochondrial-function/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/mitochondrial-ros-and-antioxidant-defence/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/mitophagy-and-mitochondrial-quality-control/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://vivalr.com/reference/c13-metabolic-flux-analysis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://vivalr.com/privacy</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>yearly</changefreq>

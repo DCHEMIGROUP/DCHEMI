@@ -125,6 +125,11 @@ Procurement, identity and quality-documentation articles for laboratory buyers: 
 - [Water Quality for Peptide Reconstitution](https://vivalr.com/reference/reconstitution-water-quality/): The solvent is part of the experiment. Residual endotoxin, trace metals and organics all change what the peptide does.
 - [Buffer Selection for Peptide Assays: pH, Ionic Strength and Interference](https://vivalr.com/reference/assay-buffer-selection-for-peptides/): The buffer sets the peptide's charge, its solubility and its aggregation propensity. Changing it changes the result.
 - [Fc Fusion Proteins in a Peptide Catalogue: Handling and Analysis](https://vivalr.com/reference/fc-fusion-proteins-in-research/): One compound in the catalogue is a glycoprotein two orders of magnitude larger than the peptides. It is not handled the same way.
+- [NAD+ Metabolism in Metabolic Research: Biosynthesis, Consumption and Measurement](https://vivalr.com/reference/nad-metabolism-biosynthesis-and-measurement/): NAD+ is a redox cofactor and a signalling substrate at once. Which pool is being measured decides what the result means.
+- [Measuring Mitochondrial Function: Respiration, Potential and Normalisation](https://vivalr.com/reference/measuring-mitochondrial-function/): Respiration, membrane potential and ATP content answer three different questions. Reporting one as the other is the most common mitochondrial error.
+- [Mitochondrial ROS and Antioxidant Defence: Sources, Probes and Interpretive Limits](https://vivalr.com/reference/mitochondrial-ros-and-antioxidant-defence/): ROS is a signal and a damage agent at once. Which probe was used decides which one the experiment measured.
+- [Mitophagy and Mitochondrial Quality Control: Pathways and Assays](https://vivalr.com/reference/mitophagy-and-mitochondrial-quality-control/): A mitophagy marker that accumulates can mean more degradation or less. Only a flux measurement distinguishes them.
+- [13C Metabolic Flux Analysis: Tracers, Readouts and Pitfalls](https://vivalr.com/reference/c13-metabolic-flux-analysis/): Concentrations tell you how much is there. Isotope tracers tell you where it came from and where it goes.
 
 ## Catalogue
 - [Semaglutide](https://vivalr.com/products/semaglutide): CAS 910463-68-2, 4113.58 g/mol, GLP-1 receptor agonist, from USD 25 per 10-vial kit
