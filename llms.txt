@@ -114,6 +114,11 @@ Procurement, identity and quality-documentation articles for laboratory buyers: 
 - [Reporting Peptide Identity and Purity in Publications](https://vivalr.com/reference/reporting-peptide-methods-in-publications/): A methods section that says 'peptide was purchased' cannot be reproduced. Five fields make the material traceable.
 - [Automated Liquid Handling with Peptides and Small Molecules](https://vivalr.com/reference/automated-liquid-handling-peptides/): A robot pipettes what it is told. Peptides adsorb, foam and carry over, and the deck validation is where those differences surface.
 - [Forced Degradation Studies for Research Peptides](https://vivalr.com/reference/forced-degradation-study-design/): Stability testing shows that a peptide degrades. Forced degradation shows how, which is what a stability-indicating method needs.
+- [Multi-Component Peptide Blends: Verifying a Two-Compound Preparation](https://vivalr.com/reference/multi-component-peptide-blends/): A blend is two products in one vial. The certificate must describe both, the method must resolve both, and the reconstitution must disperse both.
+- [Peptide Stability in Cell Culture Media: Proteases, Binding and Half-Life](https://vivalr.com/reference/peptide-stability-in-cell-culture-media/): A peptide that is stable in buffer may disappear within hours in serum-containing medium. The assay measures what is left, not what was added.
+- [Water Quality for Peptide Reconstitution](https://vivalr.com/reference/reconstitution-water-quality/): The solvent is part of the experiment. Residual endotoxin, trace metals and organics all change what the peptide does.
+- [Buffer Selection for Peptide Assays: pH, Ionic Strength and Interference](https://vivalr.com/reference/assay-buffer-selection-for-peptides/): The buffer sets the peptide's charge, its solubility and its aggregation propensity. Changing it changes the result.
+- [Fc Fusion Proteins in a Peptide Catalogue: Handling and Analysis](https://vivalr.com/reference/fc-fusion-proteins-in-research/): One compound in the catalogue is a glycoprotein two orders of magnitude larger than the peptides. It is not handled the same way.
 
 ## Catalogue
 - [Semaglutide](https://vivalr.com/products/semaglutide): CAS 910463-68-2, 4113.58 g/mol, GLP-1 receptor agonist, from USD 25 per 10-vial kit
